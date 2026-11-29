@@ -1,5 +1,195 @@
 [
   {
+    "id": "f49f6002d8948815",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-29",
+    "event_type": "departure",
+    "destination": "",
+    "summary": "传金正恩近期或出访中国 韩国情院密切关注 诗华日报",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpTUdxU2U4TWoxbVJ6c2QyNVItUTVGeDM5VE1leF9YakFfSkdHN0JHOUt3OGxQNjFrOEE3U1AtckVNYU91UlJwdW12a3MtQQ?oc=5",
+    "published_at": "2026-11-29T04:18:38Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:24Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
+    "id": "1676d44304450582",
+    "leader_name": "lands",
+    "leader_title": "president",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-29",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Israeli president lands in Bahrain for first state visit Yeni Safak English",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmE1OU5YX2pTVEJielNIUE1jMnVQV1pBV2MzWlozUldqUUNqNDVDOUN6VERlcWtlRDJaVTZYR0NQU29Da0s0S1VBekNDOFY4RGFHY3o3Wnhmc2dzNFBfZmhYdll2VmFhQmlGNEd1TXVqcEpWc1NRWWc0YnJva3NBc0VFT2Vaa2JTUmJVSEJpWmtXRWdMVW16YTlQSQ?oc=5",
+    "published_at": "2026-11-29T00:58:35Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:23Z",
+    "updated_at": "2026-11-29T05:17:23Z"
+  },
+  {
+    "id": "23afca3afaff4678",
+    "leader_name": "阿利耶夫",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-28",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "伊利哈姆·阿利耶夫总统会见爱沙尼亚外长- 阿新社 azərtac",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FV0J1N205QWNpTE50bkhVN3lCMjBVS1ZSRTZ4UkdpLWlyVHlIajdhUk5wSHRZQ1hGYy1tQl9LaHh6X2txVGlLWnN6NUVmUjJvUVFpWA?oc=5",
+    "published_at": "2026-11-28T23:41:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:24Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
+    "id": "2548637b4780b1d6",
+    "leader_name": "Balen Shah Embarks",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-28",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Prime Minister Balen Shah Embarks on Two-Day State Visit to India Ratopati",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVHJVYWw5U0JVTXN3X2JGaC1CRW9ReGlGYW8wbms2b3VwWjQ1SWowN19qQnNHTlc5ZDdvR2c0c0twbGhtTENkdWhodzdsMGFwbjA4UGRvU3pINTFLSTdUYUQzRkFXZWFZQk9NVW9qaUNlRE1WTFZiamVPZ1J4YWJqd0dOaHpSRFV3NzNWTVpfYWxqSWpGVjA5YVVqY1h0cUZQVzNyc1dCNDg0WEc5ZkpyS25tU0l3SEdjWmZFaENPeWhkOWJYYk5SbjEzNUx0aURC?oc=5",
+    "published_at": "2026-11-28T23:13:29Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:23Z",
+    "updated_at": "2026-11-29T05:17:23Z"
+  },
+  {
+    "id": "ccd6d6f84420ff13",
+    "leader_name": "of Ukraine. All galleries",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-28",
+    "event_type": "other",
+    "destination": "",
+    "summary": "All galleries — Official web site of the President of Ukraine Офіційне інтернет-представництво Президента України",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWcwS1ZSZ2ZSU0JnNXdxNXhqT2o0ZTBxZ2FHQ2p0LWFsdVhlOGVpZ0tDYWVFVnZNMFRLTVVMa29UaGZIVFhtY21ld0VmdVdET25sVkJEUmdqVmR3Y1NNeHdVT2t5MlQ2ZWo3eDhkYUxNT0traVUwUTVTaC1DVkN6ODJBRlpvcnVNZWtxa2RFSV9DLTQ?oc=5",
+    "published_at": "2026-11-28T23:09:24Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:23Z",
+    "updated_at": "2026-11-29T05:17:23Z"
+  },
+  {
+    "id": "b6875321a9a6d16b",
+    "leader_name": "法国",
+    "leader_title": "总统",
+    "country": "France",
+    "origin": "Paris",
+    "origin_inferred": true,
+    "visit_date": "2026-11-28",
+    "event_type": "other",
+    "destination": "",
+    "summary": "法国总统候选人梅朗雄：没人能在军事上击败中国，希望与中国对话 新浪新闻",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPOTE3YzlaLWhaTE91UVdxbFIyQWkzT0E5WW1WZk40NGU0bkctV2dac05aMTFoT2dYVlVsRk9idU54NzJzVG1wcW1hYzc3V1E0Tnd6UWFKTHpRQzh4bVpCYXpqWXVydjlaTmNyWWlOcnJRWXlMTzlfUzZzWHpGbnN6Yy1vNVVnaTFGQjlfbUFPbUNfOGhvdDIxQld6OXlIQjBQZFFYdTg4M25NYnBJWXNMY0t4aWxYZW5hcVROLVBXVjlfSFZHUDNuWnQ5bWdoMkM4U3JwaVZTNkFVUmNYb3d3em11X1NGbWxTemtLSFBGX3hoMF8xczFIM3BhbVU3RDl6OF9jQ1o2d3Q5d2JoMkM2bDkzQ0RsWDYtTEFOcTlUeEsyUjJDR3p2MF9kOUJVcTlWb2V0V0JvOWI4OHcxWFlTRlF6cGQtdFBsNmNOVw?oc=5",
+    "published_at": "2026-11-28T22:49:05Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:24Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
+    "id": "0e3f2532dec9037f",
+    "leader_name": "",
+    "leader_title": "President",
+    "country": "North Korea",
+    "origin": "Pyongyang",
+    "origin_inferred": true,
+    "visit_date": "2026-11-28",
+    "event_type": "other",
+    "destination": "China",
+    "summary": "韩国正密切关注朝鲜领导人金正恩访问中国的可能性。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTNGMXc3cTFXM0JXNmphb3piVDlka0IxZGltMjRKb2Q0Rnhwc0lkbDBxSEc3ZmFHZVNKbE9zUE9qLU5OY1hrdEJObEpvb1h5VmNMV3lDUldkNm9rNkJQUFhTVHc1VmZlNTNZOTFlUlRaYnNIbDFHNnkxNHlIY0QxbUtoSEFYa0xZbkd0UGpTWF9fejFHMWtlY295TFFFcTNTVEE4RXZ2RnVQblRLdXRIbA?oc=5",
+    "published_at": "2026-11-28T11:53:06Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:23Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
+    "id": "50602d946b5c584c",
+    "leader_name": "如果当选",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-28",
+    "event_type": "other",
+    "destination": "",
+    "summary": "法国政党“不屈法国”领导人梅朗雄称如果当选总统希望立刻和中国对话：我们不想与中国发生战争，也不会帮助美国人去对付中国人 Sohu",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2NtaGJaNWdkeDFIOHdBSnRxcGlQLTdEWDhBOXNLV2EyZnJtcUJ6VlVzR2lCclVZUk9QcXJWUWJZMUViSlBRUUprY2lXQ0taZGJoRDY3VzJYZ29hanl4MjR3dVhNTUxGTzhxTml2dUZKclVXUVFVSGFwVzEyWXNPajUwRU9ERHhQ?oc=5",
+    "published_at": "2026-11-28T11:12:14Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:24Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
+    "id": "c935c8c8255225ed",
+    "leader_name": "习近平",
+    "leader_title": "总统",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-11-28",
+    "event_type": "other",
+    "destination": "North Korea",
+    "summary": "韩媒称习近平告诉李在明金正恩或将访华，韩总统府说习近平未提此事但表示密切关注 DW.com",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNaGFyN0lRSnQxUldHSUxlUW9mNzJQMVQ0RjlfbF9SY0IwYjlvRWMydWk1b1RIMmxRdERaa2plS3hsT0hzRVBrZi1obFBJLV91LXZmbzBuSHUtZUVnS3JsY0tEX21UTkJkWGszeTNuSnVWOVBOWk5jWnV3T1ZjMTBNQkY5RmZaeTRzNjNfa3lGclY2allJaHU1MjBtTy1Ra2FqZG5pNWh2Rnc5RS1JV3J5cFZWbjhBZ3dXbHdFSktTN2ljVEFNOVJNM1pXVFNHWTZvU3RrVjdhSVZYNnlwUnVGVDlyMVo2ZDBWLUljdjU0UDVYYzdMODR0SXhlMUtTaFMxYXYyTFczQ3llLXBJSHZ5WVdFSl8yNlNfWW42Ulk1MmvSAaACQVVfeXFMTWhhcjdJUUp0MVJXR0lMZVFvZjcyUDFUNEY5X2xfUmNCMGI5b0VjMnVpNW9USDJsUXREWmtqZUt4bE9Ic0VQa2YtaGxQSS1fdS12Zm8wbkh1LWVFZ0tybGNLRF9tVE5CZFhrM3kzbkp1VjlQTlpOY1p1d09WYzEwTUJGOUZmWnk0czYzX2t5RnJWNmpZSWh1NTIwbU8tUWthamRuaTVodkZ3OUUtSVdyeXBWVm44QWd3V2x3RUpLUzdpY1RBTTlSTTNaV1RTR1k2b1N0a1Y3YUlWWDZ5cFJ1RlQ5cjFaNmQwVi1JY3Y1NFA1WGM3TDg0dEl4ZTFLU2hTMWF2MkxXM0N5ZS1wSUh2eVlXRUpfMjZTX1luNlJZNTJr?oc=5",
+    "published_at": "2026-11-28T10:18:41Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:24Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
+    "id": "808c37e4317076cb",
+    "leader_name": "黎明兴",
+    "leader_title": "总理",
+    "country": "Laos",
+    "origin": "Vientiane",
+    "origin_inferred": true,
+    "visit_date": "2026-11-28",
+    "event_type": "official_visit",
+    "destination": "Vietnam",
+    "summary": "黎明兴总理主持仪式，欢迎老挝总理正式访问越南 cn.baochinhphu.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYWR6N255TDlZNzNJVjluMy13X2I5TUhlUVJQai0xZUVobzE5RHpVZEZlTm9XUnlOQnZ4ajhRM3ZhMURsVkZicm1sLVJleXd4ZFlObk1ZVzM5cnZBNVFZUFpKaVZpZDhtV3ZZTmpNY21mZzh3STlzTUs0WGI3UXdVU0tnQTFfZE44ZVg4TWN1RVc5TDNGU2dWX29oejhiRHVsVnJHQjZqdzZfMzJXMHRuWnBUazNnaTZVUFBlOERMOWFaYkdzakJON293M2Fmb3F5WEJBbVBYV25GNzhaT2ZHLWx1TTExbllYQ3l6TDh6YVRVWW8yZWw3bXpLX0h4Smg5T2NsZ3M1Z3FpbGRWVU10T1BDVElESFVRSGlRbC1CU190UkdEMHZIY3NBazJ5S2NxRjZWOEI4SHFVQTlSUThKbHJ1UUFleVJ6Y2YzZ3pBTlFhZmYtbDl3Q2FR?oc=5",
+    "published_at": "2026-11-28T00:00:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:24Z",
+    "updated_at": "2026-11-29T05:17:24Z"
+  },
+  {
     "id": "841a02b7ebfda995",
     "leader_name": "Mahama of Ghana",
     "leader_title": "President",
@@ -16,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-28T06:00:58Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "f6df7778e7fdda3b",
@@ -35,7 +225,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-28T06:00:58Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
+  },
+  {
+    "id": "d6da106ab27a3898",
+    "leader_name": "Le Minh Hung presided",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-27",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Prime Minister Le Minh Hung presided over the official welcoming ceremony for the Prime Minister of the Lao People's Democratic Republic. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdm9DN1loMkpVc1J5T0JIekh5MHFIQkVWaVZtakRCcDhQQUp2aVBsUTNXdXFXZU93RmUwcFZUSmhuRlpEdk9Ia1JmN3B5dE9GS0Nfam9QVjVEck1PQm5zMVhpbERxRGdtSDBaLWxJazZWSzNCbFZ6MGhlWktqOUx0c0xSQnd4eUNSZXE5MHRfZWFYVldwZ3RTVG5STVBYcFhjTnc?oc=5",
+    "published_at": "2026-11-27T12:14:20Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:23Z",
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "aefad20bbfefcefa",
@@ -54,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-28T06:00:58Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "252710295023ecda",
@@ -73,7 +282,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-28T06:00:58Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
+  },
+  {
+    "id": "410848d27ae213bb",
+    "leader_name": "Aleksandr Lukashenko makes his",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-11-27",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Belarusian President Aleksandr Lukashenko makes his fourth visit to Vietnam. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlVjWWRSZFk3RXpCU1gweVZ0dWRPdHdKOEc5WTVENGtXU3p3Zmo0dFpaZ2NBNi03TEl5ZDc4d0RwX1JsRXZ6OGNLaW1WQWxJRTVkOS1zUTJtT1Iyb1pWVFJPNXcxRXppMzNQSU5pQmhhSW9qZW1MUVp1c3FMUGpmeDA4cmxLTnU5RGgtLUJVdUxjOXM?oc=5",
+    "published_at": "2026-11-27T09:20:27Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-11-29T05:17:23Z",
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "ab4d53dc07e6c06f",
@@ -92,7 +320,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-28T06:00:58Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "2f8441e1f69f732e",
@@ -111,7 +339,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-28T06:00:58Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "30b87149db0388d6",
@@ -130,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-27T06:25:25Z",
-    "updated_at": "2026-11-28T06:00:59Z"
+    "updated_at": "2026-11-29T05:17:24Z"
   },
   {
     "id": "27f0121eb8bdf58e",
@@ -7198,7 +7426,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-20T03:08:54Z",
-    "updated_at": "2026-11-23T05:27:01Z"
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "d56d19a3b259bccb",
@@ -23025,7 +23253,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-11-28T06:00:58Z"
+    "updated_at": "2026-11-29T05:17:23Z"
   },
   {
     "id": "98851e22d48696b0",
