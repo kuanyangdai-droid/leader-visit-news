@@ -1,5 +1,81 @@
 [
   {
+    "id": "2152efeb9f346875",
+    "leader_name": "Iliana Iotova",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-02",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Republic of Bulgaria President Iliana Iotova to pay official visit to Romania on Wednesday Agerpres",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdEVhQmVuSDh5bTRtX3o4MFZ4Z1k5c05odDI5cEVLTm1xRHFZOGlVXzJlSVhHT2hVMDhUc2N5U3pRSXJKUnQ4UjB6eWE2Tk5Gbldwc1ZXbThKRlRIdnJQM3JlOHFPOWJCN2pqRGFqZTNVREpmQVNOWS13ZjhJOHpWNHBXM3lpSmtISFcxSWV4b3YzWl9JSFM3eEkyQnY0UkhTcVNPRFFOSGhlUnIzTUgwLU12OS1aWnVZNU5TQ09USk9Yb2pRZktXR0lkeUNad2NvT2dEXw?oc=5",
+    "published_at": "2026-12-02T06:32:59Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-02T19:51:29Z",
+    "updated_at": "2026-12-02T19:51:29Z"
+  },
+  {
+    "id": "e388bed7d82adeb6",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "North Korea",
+    "origin": "North Korea",
+    "origin_inferred": true,
+    "visit_date": "2026-12-02",
+    "event_type": "departure",
+    "destination": "China",
+    "summary": "从金日成到金正恩，朝鲜领导人出访为何都爱坐火车 纽约时报中文网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONjFCRmRPSGl2UmpOM1dCbWVmNTM0b2Rta01zTFYyY21DWWRCUWhDSjdzZ2FYcmNYaC1JMmtqd1hBT2Z2Z1FOTU95RVUtaEgwZjBUUzVaTjJOaXpfUWNYVDJvWnI4cXZ5bmYtMmtISWNjQ1lRYnQ4V0NHSWZRbjAzdFU2V21UcnFV?oc=5",
+    "published_at": "2026-12-02T06:16:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-02T19:51:29Z",
+    "updated_at": "2026-12-02T19:51:32Z"
+  },
+  {
+    "id": "2b286123ccfe9138",
+    "leader_name": "习近平",
+    "leader_title": "",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-12-02",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "金正恩与习近平举行会谈朝鲜最高领导人时隔44年对华进行国事访问: 中国·国际 韩民族日报: 中文网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QcVJhV0c3YWJCWmt1LXRhTElpQmZrc2lEZFQ0VUNPN3ZzNXR0SFFWNm1pN3MxVjgwM2JsdF9mU0dzRmphQjBjbDBSQklfZXo4ODBwUFlXR3NGakJEWHh1Ymo4Y18?oc=5",
+    "published_at": "2026-12-02T01:57:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-02T19:51:30Z",
+    "updated_at": "2026-12-02T19:51:30Z"
+  },
+  {
+    "id": "82e02aa67de9e7e9",
+    "leader_name": "Xi invited Kim Jong",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-01",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Why has President Xi invited Kim Jong Un for a state visit? BBC",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85cWljYXhBTUtSOFlhSFR1WERXa1BmSEpDMGdfVWxuN3J4ZmhBTUl3Vnh2OGU0NU4wNWpPbERxWVVTbXhzSG9oVHJjLVE2S180SGlDbzkyMV8?oc=5",
+    "published_at": "2026-12-01T17:27:09Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-02T19:51:29Z",
+    "updated_at": "2026-12-02T19:51:29Z"
+  },
+  {
     "id": "1e53ce1b20c91b70",
     "leader_name": "Ynetnews",
     "leader_title": "President",
@@ -16,12 +92,12 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-01T13:57:20Z",
-    "updated_at": "2026-12-01T13:57:20Z"
+    "updated_at": "2026-12-02T19:51:29Z"
   },
   {
     "id": "bfb352fd59c4e33c",
     "leader_name": "Xi Jinping",
-    "leader_title": "",
+    "leader_title": "President",
     "country": "China",
     "origin": "Beijing",
     "origin_inferred": true,
@@ -35,7 +111,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-01T13:57:20Z",
-    "updated_at": "2026-12-01T13:57:20Z"
+    "updated_at": "2026-12-02T19:51:29Z"
   },
   {
     "id": "a5e852776136e671",
@@ -54,7 +130,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-01T13:57:21Z",
-    "updated_at": "2026-12-01T13:57:21Z"
+    "updated_at": "2026-12-02T19:51:30Z"
   },
   {
     "id": "c359c5fc9539cffd",
@@ -111,7 +187,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-01T13:57:20Z",
-    "updated_at": "2026-12-01T13:57:21Z"
+    "updated_at": "2026-12-02T19:51:30Z"
   },
   {
     "id": "5afdca3b3cc12514",
@@ -206,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-30T05:53:01Z",
-    "updated_at": "2026-12-01T13:57:20Z"
+    "updated_at": "2026-12-02T19:51:29Z"
   },
   {
     "id": "02c230e6e3b54f89",
@@ -244,7 +320,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-30T05:53:02Z",
-    "updated_at": "2026-12-01T13:57:21Z"
+    "updated_at": "2026-12-02T19:51:30Z"
   },
   {
     "id": "d3652c992a2bf1f3",
@@ -23633,7 +23709,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-11-29T05:17:23Z"
+    "updated_at": "2026-12-02T19:51:29Z"
   },
   {
     "id": "98851e22d48696b0",
