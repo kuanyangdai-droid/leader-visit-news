@@ -1,5 +1,81 @@
 [
   {
+    "id": "ce0d413f800f842a",
+    "leader_name": "Ali Asadov",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-04",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Azerbaijani Prime Minister Ali Asadov arrives in Iran for working visit AzerNews",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HU0RXdXNzVFlTVDlfX1pPNUh2cVpvbU92cnVUWjFEMTI0NlhIZGJ1TDhvRm1vZjR2aTRWQ0IwTEJKZTZpSjdaSGczVVlrcEZxX0xQNg?oc=5",
+    "published_at": "2026-12-04T10:01:35Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-04T12:41:33Z",
+    "updated_at": "2026-12-04T12:41:33Z"
+  },
+  {
+    "id": "d9decfd69246c176",
+    "leader_name": "of Tajikistan",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-04",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "President of Tajikistan to pay official visit to Vietnam Vietnam+ (VietnamPlus)",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFl3S2JoRzM0MzIzZmItYkZ0ZWRGdy13S09HQ2x3dXZteGxzb3VWWTZ3NmRSeFk5eE9FZkhWRlJrX2RYQ0hZX1NscGZjTzBTNGYzeVBLU2N5c3VSd3Q5TmJoOGRHNkFST2pzazg0M0s5dTgyMzJHc05qWXV4aENVcFJ3bFUxZmk0RUZlSl8zb1hjQ1N6cHZxVnlmR00zUQ?oc=5",
+    "published_at": "2026-12-04T09:58:38Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-04T12:41:33Z",
+    "updated_at": "2026-12-04T12:41:33Z"
+  },
+  {
+    "id": "d370435053f15f3e",
+    "leader_name": "后华国锋",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-04",
+    "event_type": "other",
+    "destination": "United States",
+    "summary": "李克勤 | 中美建交后华国锋总理为何没有访问美国？ 乌有之乡网刊",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FcnVGZGpVZGQyOEtiVDZLejVHV1ppOEhTc2RINXBWX0h1MzVaYXZ5Zkp3VFVfcy1kLXRaWXo0ZHZaTGR6eld6aXB5RDE5RkxZM3paRk1yaTRVOVVJcURHYk9GR3A3WGM?oc=5",
+    "published_at": "2026-12-04T08:09:44Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-04T12:41:34Z",
+    "updated_at": "2026-12-04T12:41:34Z"
+  },
+  {
+    "id": "52b7c0c2d96bf2b9",
+    "leader_name": "",
+    "leader_title": "Prime Minister",
+    "country": "North Korea",
+    "origin": "Pyongyang",
+    "origin_inferred": true,
+    "visit_date": "2026-12-04",
+    "event_type": "other",
+    "destination": "China",
+    "summary": "中国外交部：朝鲜领导人金正恩对华访问取得圆满成功 Malaysia-China Insight",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPbzZJU0lYOVdvTHFnOXMydWNMVWR1ZjRULXl1Skk3MmttNlB5VEY5VWxCREpnUXNGeGYwLUpkaGlNaGh6VkdjeWF0RnpscU02V1hkRGV3Xzh6YzhvWm42OVpPRDk5Zkg3N3dxME5pWjlYd3hEb0ZFNldRbHJQVGYyNlRqQ1BmZHJKdUMwM3pwWWZRSVc1WjBjNGFHSWVsVUFfai04aWowSmlxRzh6NUJha2VFVzJySXVRTU5OYzBhZ0UyZm1DeU55aW1aUDBGMjBva3ZyLW1nNVBOTFhiZjZCcWttbzlKc2I1MGJ2SjBxeVZ5Sk5La2hoSl9UVjVQamlhNHgtTTVZVkdNbDRCXzlHR1VyeFlqWko1YjA4d2hVZWp1MlJlTW1aWWhWNWcwRUJ0TFlmQkRmcFBkR1o2NTdkT0dYXzVGNlpZdUd5VXJsV21HbWItcjlTNUdTOThmQQ?oc=5",
+    "published_at": "2026-12-04T01:05:03Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-04T12:41:33Z",
+    "updated_at": "2026-12-04T12:41:34Z"
+  },
+  {
     "id": "68e77e333d4394e9",
     "leader_name": "Andrej Babis",
     "leader_title": "Prime Minister",
@@ -16,7 +92,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-03T23:26:43Z",
-    "updated_at": "2026-12-03T23:26:43Z"
+    "updated_at": "2026-12-04T12:41:33Z"
   },
   {
     "id": "5b9cbb81cec0298e",
@@ -41,9 +117,9 @@
     "id": "0e0d52e9dacb3f34",
     "leader_name": "",
     "leader_title": "Prime Minister",
-    "country": "",
+    "country": "North Korea",
     "origin": "North Korea",
-    "origin_inferred": false,
+    "origin_inferred": true,
     "visit_date": "2026-12-03",
     "event_type": "state_visit",
     "destination": "China",
@@ -54,7 +130,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-03T23:26:43Z",
-    "updated_at": "2026-12-03T23:26:45Z"
+    "updated_at": "2026-12-04T12:41:34Z"
   },
   {
     "id": "8a4a722f96b2007f",
@@ -92,7 +168,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-03T23:26:45Z",
-    "updated_at": "2026-12-03T23:26:45Z"
+    "updated_at": "2026-12-04T12:41:34Z"
   },
   {
     "id": "fbda985601ec5f9c",
@@ -111,7 +187,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-03T23:26:43Z",
-    "updated_at": "2026-12-03T23:26:43Z"
+    "updated_at": "2026-12-04T12:41:33Z"
   },
   {
     "id": "2ea1c938425d37f6",
@@ -130,7 +206,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-03T23:26:45Z",
-    "updated_at": "2026-12-03T23:26:45Z"
+    "updated_at": "2026-12-04T12:41:34Z"
   },
   {
     "id": "2cf4ef183fba9760",
@@ -187,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-02T19:51:29Z",
-    "updated_at": "2026-12-03T23:26:46Z"
+    "updated_at": "2026-12-04T12:41:34Z"
   },
   {
     "id": "2b286123ccfe9138",
