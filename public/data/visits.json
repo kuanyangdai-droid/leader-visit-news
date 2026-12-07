@@ -1,5 +1,214 @@
 [
   {
+    "id": "35f89dcd8fd2107d",
+    "leader_name": "Catherine Connolly",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-07",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "President Catherine Connolly to address ‘humanity in war’ conference as part of four-day official visit to Jordan Irish Independent",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZThKek9PX3MzQ0Q0ZjJPeXN5UzhKN2JnWGV4UFNJZ2ZoUjFBSjQ5b04yMUtaVGgza2MzcS12dURZQTNZeUFSblRVbzNCRGFpY0JWNk1vZl9sWmZIVHg2eGpMa1pHX09RTlZIdGJ0eWZMTE9ZZjVjdm1BUnJ1S0NLeFdVOVl0SGRSNlNic3FRdDVnTlcwbnZyVjBacjhyOVk5WVdCaTMwajdmMENHTmdabWtVWUpuNHVITVVpZ05QUzJHY0xpczZYNzgwaTJ0VFB5cEFFdmI1SUY2QmkzOHZzOTZXZW03eUZlMzM1ODhWT3E5X1pWNmF1Ymdn?oc=5",
+    "published_at": "2026-12-07T05:30:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
+    "id": "012eb6bd7e3ca50e",
+    "leader_name": "Vivian Balakrishnan",
+    "leader_title": "",
+    "country": "Singapore",
+    "origin": "Singapore",
+    "origin_inferred": true,
+    "visit_date": "2026-12-07",
+    "event_type": "departure",
+    "destination": "",
+    "summary": "维文本周先后出访卡塔尔芬兰和挪威 联合早报",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rQWd5dGxhbWRhaU5hTGFvUzBNcVo3UjcyVlk4TmVnR3BrdFFUUVN1bEg4Q1JKR0lDaTVMYTZudEg5cUJLMjZlZkcwR0lnZzhhdzNJM2RVdXBIU0JvUU5Da1huUk9MenNLWEY3bnoxRzU?oc=5",
+    "published_at": "2026-12-07T05:14:14Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:28Z",
+    "updated_at": "2026-12-07T05:54:28Z"
+  },
+  {
+    "id": "ae3e6ac47a7da6a7",
+    "leader_name": "Catherine Connolly commences four-day",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-07",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "President Catherine Connolly commences four-day Official Visit to Jordan President.ie",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZWpvUHR5NkVyT1djNG42VXFhZjRldG52dGVkVjVueGpST2dVbXFuLWFYRUxWWDVSTGFsd3B3Uk1IVEVXRFR2eFpSelpHbTUzNFcwdDJmLVZaMFF0ZElQM1pTSWdjOEdpUFdDN3h0Zkhnd3FaQkJBcHdrSkk3YTRhaDVDeWZzNVBRdzVtWl96MHlfOGlEWUdNdWFyU1BxVU5fb3RLUEZtY25XSGFUeVVyemdJUEh3SG5mWFBjUHlR?oc=5",
+    "published_at": "2026-12-07T04:59:39Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
+    "id": "be6c151b89f5e963",
+    "leader_name": "",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-07",
+    "event_type": "state_visit",
+    "destination": "Laos",
+    "summary": "Tajikistan President Arrives in Laos for State Visit ຂ່າວສານປະເທດລາວ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KdHV6bzRWcVNxY2tUQjhWdlM0azVKeDRYUXhTbGgzbE9LbEtGRkFQSkUxLURNUHhHa1cxZW9pVmVhdC1KVGs0WTZmTWxyTzh3X2x2YWVR?oc=5",
+    "published_at": "2026-12-07T03:38:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
+    "id": "0d2885b4522a8c55",
+    "leader_name": "泰国",
+    "leader_title": "总理",
+    "country": "Thailand",
+    "origin": "Bangkok",
+    "origin_inferred": true,
+    "visit_date": "2026-12-07",
+    "event_type": "other",
+    "destination": "",
+    "summary": "泰国总理时隔12天再度访华 稀土议题引关注 中华网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0NkRaTTROeldsYmRHUHZ2dEtGYTliWHgwcmUxMWxmQkR1ZEZRaGVDY2F5VE00c3dIV054NzhyUHFTYmRpRmdZNnZPZE0tbWJoOERwdnNpU25fR0lQM2VFLWJ0VVE2SnVmTmJsMFk0N0k?oc=5",
+    "published_at": "2026-12-07T02:41:56Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:28Z",
+    "updated_at": "2026-12-07T05:54:28Z"
+  },
+  {
+    "id": "e260ecd4dadb06c6",
+    "leader_name": "Tharman's visit. Singapore",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-06",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Singapore, Oman elevate diplomatic ties to resident ambassadors during President Tharman's visit AsiaOne",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0hxdTl6YlktaVRYTm5NRHgydTh1alhrcFhVeFd4WVNlT0JfWXJDNGF0VUJUM0lsNG1YRy0xLTlPZWJmbW83YnZMb1lSV3RnVHBJREtyYTY1UV9mZFZwTUItZFFwZHk5YVlBWU11ZmVhNjlvaHZ4MUNJZmhYNEg3RHFiQXY2dmJyRkprcWpoSFI5Zw?oc=5",
+    "published_at": "2026-12-06T23:07:04Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
+    "id": "6c3ac4cea70c0cee",
+    "leader_name": "与意",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-06",
+    "event_type": "other",
+    "destination": "",
+    "summary": "法国极右翼领导人勒庞访问意大利 与意总理会面 中国新闻网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiZjBOSzlEejJ6WDRJa29KRDVmcTJYT3FueW5fdk1SSzR0aVQ3M0lCMmd2WklBX0VqZDFKTFVITndzVGlUNnMtajNwR1h3eHJtTkExbnE1VVU2WG5ETzAzdnEzZXVmeXA1?oc=5",
+    "published_at": "2026-12-06T21:54:13Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:28Z",
+    "updated_at": "2026-12-07T05:54:28Z"
+  },
+  {
+    "id": "666dbef9a886771f",
+    "leader_name": "长陪同副",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-06",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "潘氏胜副部长陪同副总统武氏英春对乌拉圭东部共和国进行正式访问期间的活动。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdW5Yb3ZqMjJHSFdxOE1ObUNpMnlHYUtYNm1VcFlPNmdkMzhBYUR1MXlZNklYbmR4LUI4TTVFanVmSDVnMzZfNnlKUGN1eVF3ajlmZ1YtZVpYNUEzNlBlaVZUMXpPdENJNXdyMVFNa1pWT1FQTFRSLURsdHl3VHZqZ0swaGJaRlpMc2dveVM2WEZ4U2pZOGtKWm51ZUJFaFF2LW5aeGE4RUEzX1FLSzJHVzlja21CM3VVNmJDaFVwb3paX1ZhNDB2MzlpUTA2cndpY1RIU1dEUWdlSjdySkR5MFN2aGxqYWY2TUhUc1owRER3MW00cWMxWWdKczk4eU9KS0lDb0RhRQ?oc=5",
+    "published_at": "2026-12-06T21:32:51Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:28Z",
+    "updated_at": "2026-12-07T05:54:28Z"
+  },
+  {
+    "id": "0bb69d72e9ba0977",
+    "leader_name": "见意大利",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-06",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "法国极右翼领袖勒庞会见意大利总理梅洛尼，谋求组建欧洲右翼联盟 腾讯新闻",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Oc1lrM0pyanNwS2pFbFB3eFdyQWsyQkItUmlVdmVYeVVCbFIyQTdmUkdENnh5MTBqNWhQSW1zbmc5SHJheUFEQkpTbGRlbHlzU2tKZVRn?oc=5",
+    "published_at": "2026-12-06T14:39:38Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:28Z",
+    "updated_at": "2026-12-07T05:54:28Z"
+  },
+  {
+    "id": "fb636d9d4410d596",
+    "leader_name": "Andrej Babis",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-06",
+    "event_type": "official_visit",
+    "destination": "Vietnam",
+    "summary": "Czech Prime Minister Andrej Babis arrives in Hanoi for official visit to Vietnam VOV World",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS1ByRnZuZ2ExLTZkUmdXZmdCb2IzNjZISzBHN08wWVlyaEJSU05OX1BIdlloWjE5Q2dMLUxXRHQ5Rmk0V3ZLOHJUN3M4QWx4SVNqaFIxek5IbmFtdDBaTWMxTno5SUFPa09CLXVWVlZhRlQzQUpQXzUwd0NpZnpHdVBNUU1NUjNjVjNBbmV2c0lkSkNJR1NpSmhUOFUxcEhuOHBEbVJ6YjdvUWdRd3ZYMGYxclV2cGxlWVE?oc=5",
+    "published_at": "2026-12-06T13:51:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
+    "id": "462565cb05a9d3f5",
+    "leader_name": "of Malaysia",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-06",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Prime Minister of Malaysia to pay an official visit to Thailand กระทรวงการต่างประเทศ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT0Y0LWhPa1JaT1hKR3VZNy1oQmtJbHMtZFZyeGkzb1RYa2s4dkhWRFJ4MktPVFpzWmtUYXlRZjVxUE5XM3g3dEhWbkx1dUdRLURReWVjWTlJNmJuMjA5YkhiZ0RYV2ViandtT1d5ZmszamxWUzN6Q0pOSlRmTllnaDd5TW1mOWNQWGlRNmVJT0l0Z0VXYVM0?oc=5",
+    "published_at": "2026-12-06T07:49:04Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
     "id": "b2e73a1d568e2f44",
     "leader_name": "",
     "leader_title": "President",
@@ -16,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-06T05:31:57Z",
-    "updated_at": "2026-12-06T05:31:58Z"
+    "updated_at": "2026-12-07T05:54:28Z"
   },
   {
     "id": "42dbc0438182ca17",
@@ -35,7 +244,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-06T05:31:57Z",
-    "updated_at": "2026-12-06T05:31:57Z"
+    "updated_at": "2026-12-07T05:54:26Z"
   },
   {
     "id": "8fb725d45e88e48d",
@@ -54,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-06T05:31:57Z",
-    "updated_at": "2026-12-06T05:31:57Z"
+    "updated_at": "2026-12-07T05:54:26Z"
   },
   {
     "id": "0530279d44b2ac21",
@@ -73,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-06T05:31:57Z",
-    "updated_at": "2026-12-06T05:31:57Z"
+    "updated_at": "2026-12-07T05:54:26Z"
   },
   {
     "id": "f862ccc977f3ce92",
@@ -111,7 +320,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-06T05:31:57Z",
-    "updated_at": "2026-12-06T05:31:57Z"
+    "updated_at": "2026-12-07T05:54:26Z"
+  },
+  {
+    "id": "d0c74215dbdb62b7",
+    "leader_name": "of Armenia Arrived",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-05",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "The Prime Minister of Armenia Arrived in Romania on a Working Visit ArmInfo",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQb2l4Ml94RE5qaHlnYlRTamxWU3lUM1ZrWmtkcktoWERqTkFYbjZaaGxFX0N3d3pJb0xER1cyZmJlaTNrUTRBamlNNHZFVWk2Q2lyOFRjTndMdWNZU3d0dm9B?oc=5",
+    "published_at": "2026-12-05T12:44:10Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-07T05:54:26Z",
+    "updated_at": "2026-12-07T05:54:26Z"
   },
   {
     "id": "0882b6aa18ad8307",
@@ -130,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-05T05:47:51Z",
-    "updated_at": "2026-12-06T05:31:57Z"
+    "updated_at": "2026-12-07T05:54:26Z"
   },
   {
     "id": "8b887219d0f5964d",
@@ -168,7 +396,7 @@
     "language": "en",
     "possibly_special_aircraft": true,
     "created_at": "2026-12-05T05:47:51Z",
-    "updated_at": "2026-12-06T05:31:58Z"
+    "updated_at": "2026-12-07T05:54:28Z"
   },
   {
     "id": "b2dec9f917b5daf2",
@@ -187,7 +415,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-05T05:47:51Z",
-    "updated_at": "2026-12-06T05:31:57Z"
+    "updated_at": "2026-12-07T05:54:26Z"
   },
   {
     "id": "3a1f090fa77a0a2b",
@@ -453,7 +681,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-04T12:41:33Z",
-    "updated_at": "2026-12-06T05:31:59Z"
+    "updated_at": "2026-12-07T05:54:29Z"
   },
   {
     "id": "68e77e333d4394e9",
@@ -2258,7 +2486,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-24T08:05:22Z",
-    "updated_at": "2026-12-06T05:31:58Z"
+    "updated_at": "2026-12-07T05:54:28Z"
   },
   {
     "id": "52e80cb7ac93df7b",
