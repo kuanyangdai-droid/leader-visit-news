@@ -1,5 +1,157 @@
 [
   {
+    "id": "7edf0e97702d87d0",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-09",
+    "event_type": "other",
+    "destination": "Singapore",
+    "summary": "旺西伟索率团访问新加坡 汲取法律起草与审查经验 柬中時報",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBxcVp3b2JPMVEweml0T1hPNDZSazY5cjVZSmFfRVk0RFhtWmNGZEtOVjVuNGhmbVI5U2FLZS13dHVOV1pGZkRj?oc=5",
+    "published_at": "2026-12-09T08:13:24Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:16Z",
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
+    "id": "f67b5f3f72f37712",
+    "leader_name": "国和法国",
+    "leader_title": "外交部长",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-09",
+    "event_type": "other",
+    "destination": "China",
+    "summary": "唐纳德·图斯克正在与德国和法国外交部长一同访问北京/ 图斯克要求中国为结束乌克兰战争作出贡献 Informat.ro",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeXNhRW43QkUtWDJVODdjUjFzT0VHMGwwRVBTcVBOZDVWdDRqRFJXc2VBanlNcHREblJVa05vbEI0RFFUTHVKT0gyY3VoZHVGVS1wdGVBeUtpTFlNbkkzbEFWdUx1UEs2WmRhMVg0Y1BfMDl6Z3BBY0JuRmhYZENFZzBrMDR2TjA2UnprM2syekl2R2xiQldLNTYyWlZDN3dnVVhkbGRTckllQWt3?oc=5",
+    "published_at": "2026-12-09T06:11:56Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:18Z",
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
+    "id": "d0099c5003e16ff3",
+    "leader_name": "To Lam",
+    "leader_title": "President",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-09",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "General Secretary and President To Lam presided over the welcoming ceremony for the President of Tajikistan on his official visit to Vietnam. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkRCWmZzX3dPaGlYdFp0S1N6UDA0X0MtS0drOE9QVGUyX2VxdFdqX3BMdy1VUHJCQ2hmN055c2RGcGcxZWJqOXk1Zlh5cWxLbXJGRktneF82a3huUUV6MS00R1dUcGpHX2ZLeGdZa1FnbjhYaG9neHN6SXhFWjFITVNfYWo0NDI1YlQyS1RXazRNVFhNSFd2RE5VQUd3anY5bG1ydGVSS2ZCQXp3aWFOSzZGdEJUTzBhVjh0QQ?oc=5",
+    "published_at": "2026-12-09T05:34:36Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:16Z",
+    "updated_at": "2026-12-09T09:17:16Z"
+  },
+  {
+    "id": "a8fc560d052359ec",
+    "leader_name": "捷克",
+    "leader_title": "总理",
+    "country": "Czech Republic",
+    "origin": "Prague",
+    "origin_inferred": true,
+    "visit_date": "2026-12-09",
+    "event_type": "official_visit",
+    "destination": "Czech Republic",
+    "summary": "捷克总理圆满结束对越南的正式访问 cn.qdnd.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wS1NHUnBwR2w2ZUthczQ5WUVjSW1OUVR6YjhYbHhYQXZaeDVJUkl1NmdZaV81eU5LcHBVMmxqOGl4dmtlVVhmenRuazdlZ1oxMlE?oc=5",
+    "published_at": "2026-12-09T03:22:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:18Z",
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
+    "id": "4c8bb1dc07324823",
+    "leader_name": "波兰",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-09",
+    "event_type": "other",
+    "destination": "",
+    "summary": "波兰总理访华，向北京强调俄罗斯威胁 纽约时报中文网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5mVjNYOVJRUnVyYk9PNVR0WENXbHRQY3otdDlhRTdKakJiTnh3TTRhODVTUmluRmxpdWZxTl9TOFVVV1JWbWFHTXpmYmlXcTMtWjZqMm9CY0J1cmtnb1ZDNnRkVzE3UUphMWhWdC02UVRfUjFQMFFhZkxGcw?oc=5",
+    "published_at": "2026-12-09T03:10:07Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:18Z",
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
+    "id": "1585ad41db75f469",
+    "leader_name": "ENA English",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-08",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "PM Abiy Arrives in Maputo for Official Visit, Welcomed by Mozambican President ENA English",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9iNTd4US1WUWhIR3Y2dXNoU2RXWHFRZUtuTC1xQ0FtTzNLN0U0U1VIR0ZLM2RVTGpfR1FxdGlPdmx5c0RxaEFqMm1sVS04QTVIOUp3?oc=5",
+    "published_at": "2026-12-08T17:46:34Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:16Z",
+    "updated_at": "2026-12-09T09:17:16Z"
+  },
+  {
+    "id": "afeff2475fb21865",
+    "leader_name": "Tran Thanh Man",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-08",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "National Assembly President Tran Thanh Man and spouse begin official visit to Kazakhstan en.qdnd.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOXFCSUtSODk2U0lXekJDZHJyYWNzWmZRWVkwOFFNLW82QzRHM0w3cFNhZ2dzVFJZTEgtQTFoajZpdksyS1NfX0U1cVdqMTVHU1RXTXhkLWgtTklBV2YzZUhtV21EWVJRUFlyTmJRMnJtb0tLbmZIdldCa1N3LWczT0ZOcm5HQmhJaDd6ZjdxZDFJS3hPczllMHNHOGtlbG83Zk41cEI0ZDQ4RmRZcDFZQlVpMHVnUWNBS2xQRkU3Q2VZQkpkOFVKVGJCdjFCb1BxWVR0M05zbjR5Z2QyWVZuYS1fUmQ?oc=5",
+    "published_at": "2026-12-08T17:08:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:16Z",
+    "updated_at": "2026-12-09T09:17:16Z"
+  },
+  {
+    "id": "fdbf005191fb60ff",
+    "leader_name": "捷克",
+    "leader_title": "总理",
+    "country": "Czech Republic",
+    "origin": "Prague",
+    "origin_inferred": true,
+    "visit_date": "2026-12-08",
+    "event_type": "other",
+    "destination": "Czech Republic",
+    "summary": "捷克总理安德烈·巴比什访问兴安省 cn.qdnd.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fbEtsNEc0Q2V2cnUtZWM1TXVsWkp3N2JRNXFDZ0xELXJKNTRZTmIwamJlMk5DZll3M2xJSTctbUZwNVl0OVNrWTFEUWtiWGxvU3c?oc=5",
+    "published_at": "2026-12-08T10:32:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:18Z",
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
     "id": "94db46824e83bffb",
     "leader_name": "NA",
     "leader_title": "President",
@@ -16,26 +168,64 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
-    "id": "d295fb43e2dd8e9e",
-    "leader_name": "",
+    "id": "cfc8bb4bbf12e823",
+    "leader_name": "of Hungary",
     "leader_title": "President",
     "country": "",
     "origin": "",
     "origin_inferred": false,
     "visit_date": "2026-12-08",
     "event_type": "official_visit",
-    "destination": "Thailand",
-    "summary": "National Assembly President and spouse begin official visit to Kazakhstan Vietnam+ (VietnamPlus)",
+    "destination": "",
+    "summary": "President of Hungary on an Official Visit to BiH Sarajevo Times",
     "source_name": "Google News - Global Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdGk5MXI0YWM0XzVFTkUzMFZSajBfVExfa3ROOHJBdjNCYjFzeGgyLVVROEZRUTZoYW40V2ZIVWVISDI3NmN5cE5YVC12SjA1ejA5V2liSXpMcFktbUNDcWJSc09RT0g1MFJ3WFA2Nm5hbmh6RnRhODZSR1ZKNUxLenF4blFwY0hxaVNmdWY0bWpnZUl1WDhIcC1oRm55Zm56dFd2aFpFTDYwQS1LVmZOUjQ0Mlg?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSE1HV3BxVTBhOWNydHF5TWY5TWxNLThpVEtvOU5wQXU3T3prTkkwczFUV2ktajZGellFdFVnaWRzSDVkTlA4Vm93SFk5SzNtTTNaaGRTZ0YwbFFjR2ttLTJ2OEU4ZXM3UDJ2a0l2ZEJvalp4WnlMNElWUUdHZnRvMkR3SmhpcGvSAYcBQVVfeXFMUEhNR1dwcVUwYTljcnRxeU1mOU1sTS04aVRLbzlOcEF1N096a05JMHMxVFdpLWo2RnpZRXRVZ2lkc0g1ZE5QOFZvd0hZOUszbU0zWmhkU2dGMGxRY0drbS0ydjhFOGVzN1AydmtJdmRCb2paeFp5TDRJVlFHR2Z0bzJEd0poaXBr?oc=5",
+    "published_at": "2026-12-08T08:30:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:16Z",
+    "updated_at": "2026-12-09T09:17:16Z"
+  },
+  {
+    "id": "d295fb43e2dd8e9e",
+    "leader_name": "",
+    "leader_title": "President",
+    "country": "Singapore",
+    "origin": "Singapore",
+    "origin_inferred": true,
+    "visit_date": "2026-12-08",
+    "event_type": "state_visit",
+    "destination": "Thailand",
+    "summary": "Singapore President concludes state visit to Oman Oman Observer",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbGp2VHdZY3hIczhXQzRHNXR1NE9KejV2bE43WkxLQVFnU1hzUHNmWUpUN084ZElaajg2aklXNktaVUtMaGJ3VEtCakZPZ0FXWFRZc2dkaHZPR3U4N05mdEplQjdrclNqT1R5dXZ0YnNBc3FLY1JjTmdZTVdEMnNjY2U5SWFCM1BuejF0TlRlOWpzUVo2R1JJajFMU2pWc1XSAVpBVV95cUxOMjVGcDUyS25fblVNWjR5NHAtS083OVA1R0tnWm1VNy1IVFBtSTRaTC1sTXFBR3pZVEVPQjNLc093RUZiOERsY3o0bnMtNG14RHc3N2xBZkYzZ3c?oc=5",
     "published_at": "2026-12-08T08:22:26Z",
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:05Z"
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
+    "id": "32cba72361a323a0",
+    "leader_name": "To Lam",
+    "leader_title": "Prime Minister",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-08",
+    "event_type": "other",
+    "destination": "",
+    "summary": "To Lam hosts Czech Prime Minister, top Singaporean legislator in Ha Noi en.baochinhphu.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObEZESERRUlRIWmtYdUd0LVhIOGFXMl9yTldaWmdfTlFGZlliblBrUEZlYThlQXhWazhfTVVMcTJNOFJzVERKYjBpY1dxWWltYjZ5WUZza3dZcW1UcWlzTU5CQ2tjeTctaldHcW5SNHBpRXd2bDJkc1d0Y3MxS1NkNTVtZks5MlpsMFc1eEYwLTlEc1dTYWU4N3R5WXJGYnhUb3ZxenNpclpJU0ZhU0E?oc=5",
+    "published_at": "2026-12-08T07:31:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:16Z",
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "6fc03fee1bfc7b1f",
@@ -54,7 +244,26 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:05Z",
-    "updated_at": "2026-12-08T09:36:05Z"
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
+    "id": "21fd62df2fb91789",
+    "leader_name": "国会",
+    "leader_title": "主席",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-08",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "国会主席陈青敏启程对哈萨克斯坦和俄罗斯进行正式访问 VOV World",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnZnNnhSMnBtWFZFTk1YeHdvNmJxY2g2WllINnkyYTY2dVRUZmRKeDVxR1kyVWVzMElrbFRKTmhhXzgwWWVfV0YyQzVOblVyNHk4cUhWTkZHa3pmemg4OFNXSmdyV3B6WEZaLXVXaU1pWFA2Y0VEdzcwNTVobGhjZWhIaGhGZmVqMVl5RGlWUUpHcU5aVmJvRWlrSlYzak9fdDl1RXpxMHNhMFBPbHMtOTN2NWtlbDlSekhV?oc=5",
+    "published_at": "2026-12-08T05:21:56Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:18Z",
+    "updated_at": "2026-12-09T09:17:18Z"
   },
   {
     "id": "c8c3105b2f92bfe4",
@@ -92,7 +301,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "e366e983dcb11d80",
@@ -114,6 +323,25 @@
     "updated_at": "2026-12-08T09:36:05Z"
   },
   {
+    "id": "fb42c78cbe78ab31",
+    "leader_name": "与意",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-07",
+    "event_type": "other",
+    "destination": "",
+    "summary": "法国极右翼领导人勒庞访问意大利 与意总理会面 新浪网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wN3RfV0lvVVh6NFRUM1dUUFVyQVRhSGhWdjUyZzk1RWJYRnBLdTNiOXpESXYybXRhZXo0OU5TamZmT0tSZWhnTFRXR1VUd1lyZXJrY1p5bnFiVWZEX2thSi1GRk5LRkNzX0Y1RXlWYjc?oc=5",
+    "published_at": "2026-12-07T22:10:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-09T09:17:18Z",
+    "updated_at": "2026-12-09T09:17:18Z"
+  },
+  {
     "id": "2b9ad456093e0547",
     "leader_name": "Tokayev",
     "leader_title": "President",
@@ -130,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "aa15372e01161d18",
@@ -187,7 +415,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "de5b572353d067f4",
@@ -206,7 +434,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "11d1dab8ebc0e561",
@@ -225,7 +453,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "f96265a2f8095a70",
@@ -244,7 +472,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-08T09:36:04Z",
-    "updated_at": "2026-12-08T09:36:04Z"
+    "updated_at": "2026-12-09T09:17:16Z"
   },
   {
     "id": "2f3b351734a59071",
@@ -358,7 +586,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-07T05:54:26Z",
-    "updated_at": "2026-12-08T09:36:05Z"
+    "updated_at": "2026-12-09T09:17:18Z"
   },
   {
     "id": "0d2885b4522a8c55",
