@@ -1,5 +1,195 @@
 [
   {
+    "id": "8c2aad845e2aa6bc",
+    "leader_name": "",
+    "leader_title": "prime minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-14",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Iraqi prime minister begins official visit to Kuwait Anadolu Ajansı",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlp6dWwyR0JKR1o4T1laZlRBU2hPVnZmRTBQRENrTk1BSFdsZnZVcW1IbTI4ZktCdGxiVVpBYU4xakdpeEU1S3FMb2JIWTdDNnlpb21JMWVOWUU4WHNoaU5XZUdHeW1LVFhtcThjQ19ZY0E4ZkwtN2loUXE3eXdnMTd0Q2lZUG5CSGlVVThWMlV6MDNwRjFxd2s3enowdw?oc=5",
+    "published_at": "2026-12-14T11:47:56Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:26Z"
+  },
+  {
+    "id": "b645e07c2aa196a9",
+    "leader_name": "receives the Iraqi Prime",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-14",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "H.H the Prime Minister receives the Iraqi Prime Minister upon his arrival in the country for an official visit Times Kuwait",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQzZwUmZDZ2xXelhUeDdrOWtiSXB0cXFWRXhxcXlaV3B6cXJFUDdDUHpQNlc2MEU2ZjdYcGtwZndiMG9BZkdxQ0Iyc0pYOWRpYXV2bW1aejdKRUhDeVVTQW91ZnZJalN2M2JKaXNXb21XcklTUHd4ME5NUGxCblRaMFZvekpmaFBQNUxaa1hGTkwzbVprSnZtMWl5UHp1Rkk4TnRwUUxaWnhoZGVqMl96VEVkeVQ0cXN3Z3dpbVNNMW9UOE5TcFBBTHpPbDBONTdq?oc=5",
+    "published_at": "2026-12-14T11:01:57Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
+    "id": "8c7c7447d58dde09",
+    "leader_name": "Al-Zaidi",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-14",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Iraqi Prime Minister Al-Zaidi arrives in Kuwait on official visit Kuwait Times",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcGRONGd1NkhObmE5cUY4aXhVOVFiTDcyamRqZUpySTNMTy15UFowaWRya3dFYWgxNkdtYTY2RnRhMnRENDM2bWdETFV1aHRQLTNqLUh5VnhWajVNQUtPUDdLekticTRpano4bXBrdmJ6Z0Z5czdmbnZlYWNHc0JabTBvSEZnbFc3bUdXbHRzUWkzdFZsNnltejUxUlZ5OWhZYjBseUZSakRCbEhwM0kxRtIBtAFBVV95cUxOZ2xhdEluRFg3aGsxUUxEMXY2QnZNcE1aVnNTRGZGSERrcWR5OE5VMzZWRDRoZ05QaFdkQmY0SnpPT2E1MFQ3SVZQTHdCS3IzdmRQM01NZ0ZyZ2tLV2FWZzliZmxvckRQMW55cWtmMVJrYW84MlctdEJFQnpaZnFPSHMwT1JDNkJnOEdfeXRoY1JsZXBiRzZzZHFBR0gwZloxNXcyLTNLTGtWcWlHRnZKbV9ySTE?oc=5",
+    "published_at": "2026-12-14T10:50:06Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
+    "id": "f0f418f9978d76a9",
+    "leader_name": "Muizzu",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-14",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "President Muizzu’s state visit delivers 11 agreements with Bangladesh Howl.Link",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tWWVzM1lTMHNzRjFwaExfUW9JWWlISUtFODFVUy1Rb0VVTHJiSERPVG96VU5CckIyMm1n?oc=5",
+    "published_at": "2026-12-14T10:15:06Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
+    "id": "1b386f41df7df6e5",
+    "leader_name": "Departs Baghdad",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-14",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Prime Minister Departs Baghdad for Official Visit to Kuwait » Iraqi News Agency وكالة الانباء العراقية (واع)",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVldCclJVZVlNZVBsV0NKOTVqMG1IZ3dQX0UtWEJlRnEzaURTMTc2ekl5SmNqUWFRNlJ5bWhEazRnZGtRcXhwUWNVTzBtX0g0dVFxbkVVd0dtRVRWdTR1SS1kUnVfQjBQdkxXNndWNk1ZOHhDelBXdVV1c0dlQTJva0hnZURKVGNySmRUYzR5Z3JLQk9pdnpJcFhoQVNBdw?oc=5",
+    "published_at": "2026-12-14T07:55:49Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
+    "id": "d22cb9e304a63369",
+    "leader_name": "习近平",
+    "leader_title": "",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-12-14",
+    "event_type": "arrival",
+    "destination": "",
+    "summary": "习近平抵达迈阿密出席二十国集团领导人第二十一次峰会 红星网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yeXBOelludWFTekphX1pYTXg5UWhrMFhBbFBLd21kNUdnbkU2WlBQM0h1OEh1a1ZpNTRMZDBQTUxpOU5OX18wbGNZZUs3MXpDZVNZNmN1LVlQMFJ0ZGFjQWp4Zm5TZw?oc=5",
+    "published_at": "2026-12-14T01:35:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:26Z",
+    "updated_at": "2026-12-14T12:08:26Z"
+  },
+  {
+    "id": "e9ba7e81a0b720a1",
+    "leader_name": "见李在明",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-13",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "特朗普：“将会见李在明总统……我们关系很好” 매일경제",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54N21EN1FjaTI3Ym9mU1gteGRwc1Z1ZWlJQlg1Z0JvVVlmeF9EM2ZKQzdNS1pQdFl4dTY0ZzMzZ0ROUmowU3BfU240amhZSFF1UldV?oc=5",
+    "published_at": "2026-12-13T21:12:22Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:26Z",
+    "updated_at": "2026-12-14T12:08:26Z"
+  },
+  {
+    "id": "c6014c484fc50f79",
+    "leader_name": "Chooses Albania",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-13",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Kosovo’s President Chooses Albania for Her First State Visit Abroad Euronews Albania",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUTI1SndaeTcxaVgwRUdpNzlaWlhHeXd4b0I4TDB1WmNhMGtkRzZUb2prdXdERk13T2xoUlY0UDVDcXdaQ2tUb3NldDZEbzdRT1Y5Z2Jpa1dPZnVBU2YtTWQ2Q1JFSk5QcEhpaUt0aGdNaUR6OTFwTi1DOWk5QjAxeEhCYmxIZDI5YUdBR2xtUXAzVDVv?oc=5",
+    "published_at": "2026-12-13T16:11:33Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
+    "id": "08ae2c0bc158cf4c",
+    "leader_name": "Mohamed Muizzu",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-13",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Maldivian President Mohamed Muizzu arrives in Dhaka on three-day state visit ANI News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHQ3VU1hWjZ3a1B0OUhueDZ3b1lyQmlsaWhWZ3lJdHFEZFVHMGc1cVh0ZUIyUTlLRXZ2RHNYN2FBMHIwelhUeU1BLWJ0YnE5UHgwbmxnVmhwV2hpcDFpZkJjS3VyOVBJMWNNSVJIckZ1Y2FQaXBXV1huQmphVXF5RDNKTlhsWlBJNy0yamlHMVRVZjRBVlBWcGVWVG95ZU84bkpILVNFNXZBTXFaMTh0V1I0SUVlU3QtX1FmVXVIMnhYWW1tTEZLa2lR?oc=5",
+    "published_at": "2026-12-13T13:09:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
+    "id": "39566b19c521cbee",
+    "leader_name": "Mahama returns from three-day",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-13",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "President Mahama returns from three-day state visit to Burkina Faso Modern Ghana",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmZQTnpPMjBTOUlQcVBKME9mMkJzRUFEVXgweDhZODIwWUNmaFd6Y1F0RGRHSzVaNVREYkRvb3V6RnVjT1JVMjBWVEgxaUdQTW5yUkM2Y21nTDdzLVBVYkFlUmRxeGVXUHRnQms4T0VGY21wME1ZcllPS05WTG9wNXgtQWtvblVMcHR2OGxvbE9tWVlkRDJKV2RhUGnSAZsBQVVfeXFMTmhzdV9naFhTNGJ5aUF0VEYxaG5tRF9ZTkxCMFdXTDRUN19KNGJ6U2lqSG5yQk5QaktxdENtS29GTjM1c2pTUTNFY1F6enhfcHFDeEQwczZnX3NDWjF2YWVReGdDZGN2NlNhLXAwSVBsMGZjMlE4ZzBySkhRWHVpVWFpTWNoNFdRX0FzM05acmg3V0otdWhKano1Zms?oc=5",
+    "published_at": "2026-12-13T12:50:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-14T12:08:25Z",
+    "updated_at": "2026-12-14T12:08:25Z"
+  },
+  {
     "id": "de13be4f27be81dd",
     "leader_name": "国会",
     "leader_title": "主席",
@@ -16,7 +206,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:36Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-14T12:08:26Z"
   },
   {
     "id": "1a3d87ce3a9492ab",
@@ -35,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": true,
     "created_at": "2026-12-13T11:24:35Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-14T12:08:26Z"
   },
   {
     "id": "fbfc861a8635da69",
@@ -54,7 +244,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:36Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-14T12:08:26Z"
   },
   {
     "id": "242a4fce5c798b07",
@@ -73,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:35Z",
-    "updated_at": "2026-12-13T11:24:35Z"
+    "updated_at": "2026-12-14T12:08:25Z"
   },
   {
     "id": "22b4b993c7140751",
@@ -92,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:35Z",
-    "updated_at": "2026-12-13T11:24:35Z"
+    "updated_at": "2026-12-14T12:08:25Z"
   },
   {
     "id": "4485a3cf449c6d36",
@@ -111,7 +301,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:36Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-14T12:08:26Z"
   },
   {
     "id": "7766d9c102b64d78",
@@ -130,7 +320,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:35Z",
-    "updated_at": "2026-12-13T11:24:35Z"
+    "updated_at": "2026-12-14T12:08:25Z"
   },
   {
     "id": "4e6dd20c2e5d51db",
@@ -206,7 +396,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:35Z",
-    "updated_at": "2026-12-13T11:24:35Z"
+    "updated_at": "2026-12-14T12:08:25Z"
   },
   {
     "id": "7ecad3fe8f3fe3a0",
@@ -225,7 +415,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:35Z",
-    "updated_at": "2026-12-13T11:24:35Z"
+    "updated_at": "2026-12-14T12:08:25Z"
   },
   {
     "id": "ed42ae43ad890f3d",
@@ -263,7 +453,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-13T11:24:36Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-14T12:08:26Z"
   },
   {
     "id": "833de0a837473859",
@@ -11815,7 +12005,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-14T12:08:26Z"
   },
   {
     "id": "6525dd8a718bb919",
