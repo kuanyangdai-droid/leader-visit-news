@@ -1,5 +1,252 @@
 [
   {
+    "id": "d93db394a4bfdc24",
+    "leader_name": "Tô Lâm",
+    "leader_title": "国家主席",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "越共中央总书记、国家主席苏林在G20峰会期间会晤多国领导人 cn.baochinhphu.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNRXRoQV9QYkRyaXBZcWVkV19BNmFfOUxyMlhrQjhOQzctQTZxUlJYajJPdzNsUmNQZkNtQ0ljOHpOeXlaeGxNVjdUQnRvaFBqUE9mQXo3alhCZUl5M1d3QWJWSGdVUUVrcldUU194U3V2WWxOTVEtTzhWcng5MkhGa09FVXhRdUNsVW5BQ1dob0tEZ1BzeWNMV2Rpc3hhR0dWYmV1a0NFOGg4ak40bmRWMnhLXzdmd2lBeGNoRE5SLWY5UHZod2ZPZGV4djFDOTFZVW5GOHpuRU96R1RHdUpqaGdseVdPQlR1QmY3NDE0aFZET2xQa0ZUUllvc3NqdFBjSVVGeGtId3c1WGZxTVg5OExTSTk3Yi1IMWg2eXlTUDU3UDJJdGh1T21td1ZHXzhScUxfXzZEaFVlb2Y5dUZmcDJVblpPMFhadXQteWgtTVo0aFBfZUVNLXlHemJLem1iY3FHZWs5akJVNzJTczVmSnRsUUloODQzMlVKaElJN205Sy1hSk1xdjhqTDQzZw?oc=5",
+    "published_at": "2026-12-16T10:26:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:54Z",
+    "updated_at": "2026-12-16T10:52:54Z"
+  },
+  {
+    "id": "bc66169339bd8833",
+    "leader_name": "expected",
+    "leader_title": "prime minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Singapore's prime minister expected to talk trade during visit to Canada Yahoo News Canada",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcmtnNk44TndSaG82bkdrYWpzNVZLX2ZEbDhSWVh0eUlPdlhULUpSdVAtQXZtWk1MQm9iZTYwSVgxcDNhTzJmbEZwTXYzYlprS3pyZTBPc29SbXEzZFVUMU1XcC1Mdkg2blJYQW1kdkFSRjBuV2VLQlpzeXBKZVlVV3BaMldsYlE?oc=5",
+    "published_at": "2026-12-16T09:00:22Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "6431f76fd3b5dda2",
+    "leader_name": "Abiy Ahmed has arrived",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Prime Minister Abiy Ahmed has arrived in Maputo, Mozambique, for an official visit. የመንግስት ኮሙኒኬሽን አገልግሎት",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaDgxS2J3SXMtV3VYUHA3dUQweWktM2lPNndZRXhLRFVOZkVFQ1VUNDZhRTVJRXN1RlBfYnFFYTgtMTJ6amh2WmRsdFplT09nU3FRZVo0Uk1SSTVIWDRZTmxJcHdVT0s3VE1xQk5JdXkwWkE0MEoyRy1CaTczMldXQkJwSGtjcWhvMkpVbHF1VkZVcEo5RGFpcE5LemI3OVA5YktQSEN2RkJlVHVRbzFJZl81Q01WRm8wb0E?oc=5",
+    "published_at": "2026-12-16T08:15:41Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "5084984c0170fd64",
+    "leader_name": "Droupadi Murmu",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "President Droupadi Murmu Arrives In Madurai For Multi-State Visit Tour Mena FN",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVhjT2lpREc3aXFQUXdvdVQ4WXFMaHVqZS1yMFNEUVdvRC10UWVnTTNKWFlrYks5QzZMbW41VTdLdkl2TDhXSDlVZ01wS2h6SmZldnJ6ZklTWDNaMW9QUjJLT1lDVHJFYWpDOTdpMjNKdG05T1o5czlzQ1dLcHItbVhOMncwd3lOdk1Jb0dZUFlfLVd5eXlfZjlwdTNXWXU4Wnc?oc=5",
+    "published_at": "2026-12-16T07:45:44Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "f4cb6221d28cb89e",
+    "leader_name": "To Lam",
+    "leader_title": "President",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-16",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Highlights of General Secretary and President To Lam's working visit to the United States. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdXQ1bVVvc1VNRW5udGZZMUxKM29obnlZaG9GTFM2NnMyODJQY0Q4S05jd1NQQjBSbzNYZWxZOEJxSDRRSjQzV0IwMUxTTmd6WE5COXo2aGZHTUFZcldWLXdmZE54T2R5Ni1hZW41Mm5ackNqMTBlUVBfejN3d0ZtSU1wUi1HNjc3X1A1NHdDbmVoaWVHOVNzancwcTM?oc=5",
+    "published_at": "2026-12-16T04:58:07Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "f79f5415aa1daa64",
+    "leader_name": "Muizzu returns",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "President Muizzu returns to Male’ after three-day Bangladesh state visit SunOnline International",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1QNkFMYU5wbWRSVmhqOUJGeEpZMWtCVUhhTmZMcWdRNnZtY0dCVGlIS201NUNBU08yM0FBX2VReERQLXc?oc=5",
+    "published_at": "2026-12-16T04:44:47Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "9c41c30606de3a3f",
+    "leader_name": "总书记兼",
+    "leader_title": "主席",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "总书记兼主席杜林圆满结束了对美国的工作访问。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOUlIMFVwc3V6Ul9EMUIzUnctbGdHM1dHem5Va1dTS2xDSkhpc3ctZ1dSQmNMUjBLUGpQZHR3UFpxaG83R1lnUVNPS0VnTjFzV1dJMk1NMlByb1dOZUNoZV9UNnYyeTNyZnNuMUttdFluY1NyeHZkYUtOQV8wcXRYTU1NZV9fcGRtT2xaa2szOVM5dUdENllUcTNDcW9wTnljcFVSSTVjTi0?oc=5",
+    "published_at": "2026-12-16T04:30:18Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:54Z",
+    "updated_at": "2026-12-16T10:52:54Z"
+  },
+  {
+    "id": "2ec0641e07886064",
+    "leader_name": "不是好",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "拒绝特朗普，泽连斯基：愿为停战辞职！特朗普：让他辞，他丧失了大片领土，还导致100万人伤亡，不是好总统，乌克兰永不可能加入北约 每日经济新闻",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSY0lsSURLcU5mcmtzS1VUa2FFNEJaT1VpR1d4QjVHNHpuR2tqTmlZZHM2X0F4VFNld0F5LU5qSFdMV2NwRTdSZlg3MHBYSk1nOHJJQ2ttSk5wSWJ1MURmQldZZlI5UQ?oc=5",
+    "published_at": "2026-12-16T03:19:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:54Z",
+    "updated_at": "2026-12-16T10:52:54Z"
+  },
+  {
+    "id": "116838036f898d7b",
+    "leader_name": "",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "official_visit",
+    "destination": "Cyprus",
+    "summary": "President of the National Council of Slovakia arrives in Cyprus for an official visit CBN.com.cy",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGpFZENKNkhsc2NYbUhONE90UGN2T3Z3M1FkMG9XUktZbndxUjluUGoydHlzQXpYSF9sTEM4bFFRd3o4ekw1MlpzV0tXQ25VeFlSczN3aXN1YS1ZNHowS1YydkROVTduWXdiTHBTNzlDdTloQ2szWl9Dbi1kb3pKU3h6Z0IxMjRpVVVKQUFCdHlNODFZc2xFZldta0paYWFWZ3V0ejN0RHZMQm1OMjIwU20wbkcxRmJqSVgwRXZmaEg?oc=5",
+    "published_at": "2026-12-16T02:49:53Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:54Z"
+  },
+  {
+    "id": "c42e06ba4d73eb9a",
+    "leader_name": "Lee invited",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "conference_attendance",
+    "destination": "",
+    "summary": "President Lee invited to Trump's villa, to go to the U.S. again…Summit meeting on the 19th 뉴스웍스",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FYUpfTnR1VTljM1FiaWVrY3NWV083ZDJDMkMydDdQZDFQb1lMX1AwZGRSODN5ZjQ0cUx5RlRsVGNRVVNkWFNCVERwT0kxWDFJY0JlVVBNdVdUQ1UyWGwxTFZYLW9FM2piMnNPWA?oc=5",
+    "published_at": "2026-12-16T01:28:40Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "09ec1e474a4d4ac1",
+    "leader_name": "李在明",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "李在明总统19日在美国海湖庄园与特朗普举行第四次首脑会谈- 阿视亚经济 아시아경제",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tZXYyRFVYR04zTVZNYVA2bG14QlpDVDZWY24yNFVMYlpENldTQmFFM1NBOVR2eWUwRXVucFNuOGhTRExON0c4MXF4YmMyRFRWeHZva0pJdjBBQUhHT1BMZXp0NW4?oc=5",
+    "published_at": "2026-12-16T01:17:28Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:54Z",
+    "updated_at": "2026-12-16T10:52:54Z"
+  },
+  {
+    "id": "c5de9d660dd1fe74",
+    "leader_name": "To Lam",
+    "leader_title": "President",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-15",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "General Secretary and President To Lam successfully concluded his working visit to the United States. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXk1d29ROTFNY1JnVi0xTkdIUWpER05FQTM1d1EtQVY4eDZrRm5mcDRaeWR4NDNPUUhoSkQycU00a2xwQXAtdmtzMGRHM2RydzhmT3RDMjIwQ3RqWmo1ZXh5cGxtVFFKWVdiM1pZZU14U00tUUw4XzE1WGNxQXhiZTJGOVhiSWRrVE5JNEFIUFNyT3pqa1RsWll6dy1hbG9oU04xdg?oc=5",
+    "published_at": "2026-12-15T22:56:56Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "f7c8423cde423d6a",
+    "leader_name": "of Kazakhstan Alexey Tsoy",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-15",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Advisor to the President of Kazakhstan Alexey Tsoy Pays a Working Visit to Singapore GOV.KZ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NbV9rTG5VMFg2dEN4aExIQ3pURVc4Y3lnVjliczE0alBHU1FVZGRRcG9KTkNMc0tLVGJZc3lQeGRJTEQyVDhQWGJrWnY3bS1WVDhjVUlyZWNFRVExX3BhclYwRS03M0hmbS03ODJ3WkNBUGg0LVk5WWNCOA?oc=5",
+    "published_at": "2026-12-15T18:00:45Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:53Z",
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
     "id": "dafc8b6e41fad7ca",
     "leader_name": "Mohamed Muizzu leaves Dhaka",
     "leader_title": "President",
@@ -16,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-16T10:52:53Z"
   },
   {
     "id": "69e88f79bcbb1cfa",
@@ -35,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-16T10:52:53Z"
   },
   {
     "id": "777a0278b6a61ccd",
@@ -54,7 +301,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-16T10:52:53Z"
+  },
+  {
+    "id": "0868830b3df64381",
+    "leader_name": "黎明兴",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-15",
+    "event_type": "other",
+    "destination": "",
+    "summary": "黎明兴总理出席在岘港举行的半导体集成电路先进封装技术生产实验室项目竣工仪式 cn.baochinhphu.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQU3pnc3UzX1J2WWI0cnUwZ1RjcUNnMDk0QzhaQlJGNDkxUzg5WUs1Vnh5b01IWVBZTHFTSWRwalljTDlqSXgzUWJZckVtSmFWWTFHMlNOOHFWYzM4YUFvSDNvVV9kVk5id2ZEamxsdUJWaHBqOC1hNlNMVEplM29PV3F5NkVVMkd2QmZxOGNaazh4TXgtZlB5WVIxV283RktnYll3MEU5STlrV2U5U0hyTmpvZ1ZTcjVSQUM4bnM2c2RiYUwyRURDdkkybXlCVTVlcmlBaEZtRF9aZnFEeTZTMDVoZUtqR0gtRVFJcXBTbmdNTlRrUDIxVExtdEp0eE42RkhmalhfYkVza2JYS2FSaVpHN1V0MEN4T0dDUEVyUUFZaEpreVVRcnN0TTdqa19INWJPbjNkQ01adjhyYmNtREhoN0tzRmRxM0xNcGNhejlqd3FaWl81ZHc3YUY3cmpxd2NLR2Y3dTIwRk44ZlVsSVpuZ1hyVkd2bjZvNFhGR2VIZDZCM0s0X0FIT3N6alJoRzFoTS1kZjJ5Qlc0VVFfUFhaRi1ZV3lCc19Ea3VjV3JvYXRNcFA4U2I4WVdscUh3T1ZLQlB0T1ljOEFiVmNRM0Y0OEI0Y2hfcHNMSDR0bTFFeTVvVy04dkdISGo4R0c0X3ZDdE1TTXlHSENrRVhqanVmS0FjMDRubFFac281SDFtVWxESkw2VzlB?oc=5",
+    "published_at": "2026-12-15T12:00:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-16T10:52:54Z",
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "f1a3c9f1b3602be4",
@@ -92,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-15T18:02:04Z"
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "2163e5d30202ac32",
@@ -149,7 +415,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:04Z",
-    "updated_at": "2026-12-15T18:02:04Z"
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "dc5e658865c9cfea",
@@ -206,7 +472,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-16T10:52:53Z"
   },
   {
     "id": "8c2aad845e2aa6bc",
@@ -225,7 +491,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-14T12:08:25Z",
-    "updated_at": "2026-12-15T18:02:04Z"
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "b645e07c2aa196a9",
@@ -244,7 +510,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-14T12:08:25Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-16T10:52:53Z"
   },
   {
     "id": "8c7c7447d58dde09",
@@ -282,7 +548,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-14T12:08:25Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-16T10:52:53Z"
   },
   {
     "id": "54d8205a7bef3ae4",
@@ -358,7 +624,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:04Z",
-    "updated_at": "2026-12-15T18:02:04Z"
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "199e43ca6de45466",
@@ -12309,7 +12575,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-14T12:08:26Z"
+    "updated_at": "2026-12-16T10:52:54Z"
   },
   {
     "id": "6525dd8a718bb919",
