@@ -1,5 +1,100 @@
 [
   {
+    "id": "abb8e6a61213569f",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-17",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "李在明飞抵利马开启对秘鲁正式访问 韩联社",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BajFDVHl2VUhVTjV0SW15ZTJvdmF6X0FPeFM0X25lcXE4YzRZVXRoX3RaREZfOERnU3poLU85SlhVVlhmSWpZUWRrZk0wNzd4blRmNG80STJKUHRjdWZ2c0pvYmN6c014TEUtd0xfNFMzTzJBOXFhUQ?oc=5",
+    "published_at": "2026-12-17T00:38:36Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:03Z",
+    "updated_at": "2026-12-17T04:27:03Z"
+  },
+  {
+    "id": "85e2d01cb2b33528",
+    "leader_name": "Lee Jae-myung",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "South Korean President Lee Jae-myung arrives in Peru on official visit Agencia Andina",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSjNKc0luODY0LTVVX0hSa2dXVmhrT2F3cC1qazljM3B2YVgwVFJ5ck9GaVRKNUtkQmdFUkNzRmU5RzVSME9uaFlobUwxUm04RmpWX1pNS2F2XzZjSzJ6Q01QZm1TZmtSWExFbG1DSTk4dElCeElrQjhCdmtiRUl2ZFhJRHNYSkU5RGJXY3ZNVWliNlNqWTVTZXlFc082QTBaR3Z6NjMzUTF0YzEzUHVRSWU5U1M1dw?oc=5",
+    "published_at": "2026-12-16T22:28:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:01Z",
+    "updated_at": "2026-12-17T04:27:01Z"
+  },
+  {
+    "id": "8f549fb123f8d4ca",
+    "leader_name": "Lee Departs",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "President Lee Departs for Peru on 2-Day Official Visit After G20 Summit in US news.sbs.co.kr",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ldDhya0NQUjZZZHE1YjB0MnBTWUxlRjBLcVJfdFlxdy14ZHlYV1puQmZMMjFINnY1N0k0N2V3TnF2bUZtLXVCQW8tNkdWZndxYUVwLUNTVDhZWGs1bWVQWmt1NmVGTHRYbzNzTjJB?oc=5",
+    "published_at": "2026-12-16T16:04:46Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:01Z",
+    "updated_at": "2026-12-17T04:27:01Z"
+  },
+  {
+    "id": "c89f1e7eb8de82f3",
+    "leader_name": "Macron",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "French President Macron to begin two-day official visit to Malaysia Monday The Sun Malaysia",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdk5IYmx3QkNESTJrRXo1TzZ2TUVSUEFmaHVuOV92d29FcWlIOGJNaFBKUGx5U1FaMk1rNkdmUjAtZjNkNWcxTGlZelhacGM4NTJRUEEtUHJXNnhWQjFZT0toSjNhNi1NSU5tc3F0WXNNZ0ZsbzNrUUNZWUViUDZFdjZKYlE3Vkx4NEZZVDJnWUFlcVNhZDJ5TE9ydExjelE?oc=5",
+    "published_at": "2026-12-16T14:36:23Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:01Z",
+    "updated_at": "2026-12-17T04:27:01Z"
+  },
+  {
+    "id": "ff98ca8ec0cc4530",
+    "leader_name": "discusses trade issues",
+    "leader_title": "Prime Minister",
+    "country": "Singapore",
+    "origin": "Singapore",
+    "origin_inferred": true,
+    "visit_date": "2026-12-16",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Singapore Prime Minister discusses trade issues during an official visit to Canada arabcanadanews.ca",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmlfdlJKVTVNWldrSmw0Z2JvZTJ4U3Y4MEpZdVRFZERDSy1QTTZIclRSUGJLakZzM2JzLUFNbk5yN0RoQVJxQzR0cHV1UVlDa3dxRi1XckdRZEhFS0J1akYtNDhiNm9GUXk1eTE4NFdQVk9RM2dpY3NJakg0Y1Z6RGFzSC1zSkdGRkhFZzMtbkU0c1FTaWNvUmdHX3VtTEpMdjJpQlR1UlBXcDJseWd3M3lLUDlNLWlRUWhn?oc=5",
+    "published_at": "2026-12-16T13:52:35Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:01Z",
+    "updated_at": "2026-12-17T04:27:01Z"
+  },
+  {
     "id": "d93db394a4bfdc24",
     "leader_name": "Tô Lâm",
     "leader_title": "国家主席",
@@ -16,7 +111,26 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:54Z",
-    "updated_at": "2026-12-16T10:52:54Z"
+    "updated_at": "2026-12-17T04:27:03Z"
+  },
+  {
+    "id": "e7ea0e7f381e7441",
+    "leader_name": "黄循财",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "黄循财总理访加拿大 两国交换经济伙伴框架深化合作 联合早报",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nc1N0VGR2MUhycS1INk9uZUEtSG54VDlLdjcxcUVHcFBncUVGWW9WR1ZkcjB4bF80M3l2TFR1MWx1QV9iaFJiTGhYZkJZUzdPamgtcFItNFV1NTJqYnljcW90TkF3WHRpVnBCWnByVHc?oc=5",
+    "published_at": "2026-12-16T10:00:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:03Z",
+    "updated_at": "2026-12-17T04:27:03Z"
   },
   {
     "id": "bc66169339bd8833",
@@ -35,7 +149,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "6431f76fd3b5dda2",
@@ -54,7 +168,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "5084984c0170fd64",
@@ -92,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "f79f5415aa1daa64",
@@ -111,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "9c41c30606de3a3f",
@@ -149,7 +263,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:54Z",
-    "updated_at": "2026-12-16T10:52:54Z"
+    "updated_at": "2026-12-17T04:27:03Z"
   },
   {
     "id": "116838036f898d7b",
@@ -168,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:54Z"
+    "updated_at": "2026-12-17T04:27:03Z"
   },
   {
     "id": "c42e06ba4d73eb9a",
@@ -187,7 +301,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "09ec1e474a4d4ac1",
@@ -209,6 +323,25 @@
     "updated_at": "2026-12-16T10:52:54Z"
   },
   {
+    "id": "173e3a82cdb6672c",
+    "leader_name": "证实美国",
+    "leader_title": "总统",
+    "country": "United States",
+    "origin": "Washington, D.C.",
+    "origin_inferred": true,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "泽连斯基：如果俄罗斯同意停止战争，我准备卸任，不再参加未来的选举；证实美国总统特朗普上周曾邀请他访问莫斯科与普京会谈 凤凰网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00YlFZNmFjVmUtSVR0emdScW5ucklpT0FvZUVHcUxnNENEUG9KQnZ3QjdDRWZkM3psQTMzaTlyanpnSTlkR1U5V05OcHc?oc=5",
+    "published_at": "2026-12-16T00:24:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-17T04:27:03Z",
+    "updated_at": "2026-12-17T04:27:03Z"
+  },
+  {
     "id": "c5de9d660dd1fe74",
     "leader_name": "To Lam",
     "leader_title": "President",
@@ -225,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "f7c8423cde423d6a",
@@ -244,7 +377,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "dafc8b6e41fad7ca",
@@ -263,7 +396,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "69e88f79bcbb1cfa",
@@ -282,7 +415,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "777a0278b6a61ccd",
@@ -301,7 +434,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-16T10:52:53Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "0868830b3df64381",
@@ -356,9 +489,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWJaa1dIU1ZjeUtMQ3UxQmxWTGlnTXNyU2owNE1nUUtDOWk0SGp2QTRMYUh1clloX0YxMk8ybWpQeXJHQ1E2YnFRT3kwRkZzS1JhaUxNb0E2emlVR1NlT3hyOThBV09QRzNZWGdmUGpzYllYX1lzcVNYdGtTeG9XUVRfVkFuaHVYNnNqdDFveFY0UFJvZXdrMkRqSWcxa3M?oc=5",
     "published_at": "2026-12-15T08:50:22Z",
     "language": "en",
-    "possibly_special_aircraft": false,
+    "possibly_special_aircraft": true,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-16T10:52:54Z"
+    "updated_at": "2026-12-17T04:27:03Z"
   },
   {
     "id": "2163e5d30202ac32",
@@ -415,7 +548,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:04Z",
-    "updated_at": "2026-12-16T10:52:54Z"
+    "updated_at": "2026-12-17T04:27:03Z"
   },
   {
     "id": "dc5e658865c9cfea",
@@ -434,7 +567,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-15T18:02:03Z",
-    "updated_at": "2026-12-15T18:02:03Z"
+    "updated_at": "2026-12-17T04:27:01Z"
   },
   {
     "id": "e5ae49b9014602fe",
@@ -12575,7 +12708,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-16T10:52:54Z"
+    "updated_at": "2026-12-17T04:27:03Z"
   },
   {
     "id": "6525dd8a718bb919",
