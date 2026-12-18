@@ -1,22 +1,193 @@
 [
   {
-    "id": "abb8e6a61213569f",
+    "id": "161ad42e9af5afd7",
+    "leader_name": "To Lam",
+    "leader_title": "President",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-18",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "General Secretary and President To Lam's working visit: Shaping new opportunities for cooperation. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM1F2ZDBQZVZOSUQ1TGJSeTRqUGZkQUVsMGJmVFk0bzFRN0xBeFo5aVdGRnE5LXNyMTBEU1lZT3U1YkNWVjhCVXdDMzJ6TVJKX0pSTGdieFExaXdwa3JLMXE1OGx5RlNrNk91QXAwMnNRVWExemt4X1BBeDFUdDNENktvaDhmUGQ5cEVsWGJBTEl4OW1qMlkzcjFRdVc4dXluLXZRZzV3WkQtLWRJSHlaVUFnSQ?oc=5",
+    "published_at": "2026-12-18T03:19:26Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:51Z",
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "2cf286960190fabb",
     "leader_name": "",
     "leader_title": "",
     "country": "",
     "origin": "",
     "origin_inferred": false,
-    "visit_date": "2026-12-17",
-    "event_type": "official_visit",
+    "visit_date": "2026-12-18",
+    "event_type": "other",
     "destination": "",
-    "summary": "李在明飞抵利马开启对秘鲁正式访问 韩联社",
+    "summary": "韩秘领导人举行会谈 商定深化经贸与军工合作 韩联社",
     "source_name": "Google News - Chinese Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BajFDVHl2VUhVTjV0SW15ZTJvdmF6X0FPeFM0X25lcXE4YzRZVXRoX3RaREZfOERnU3poLU85SlhVVlhmSWpZUWRrZk0wNzd4blRmNG80STJKUHRjdWZ2c0pvYmN6c014TEUtd0xfNFMzTzJBOXFhUQ?oc=5",
-    "published_at": "2026-12-17T00:38:36Z",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GRE9ZeXk5WGM2aGxGd3o3OVRZc2U2ZnBGcFM4RjRpMnhuZmJfYV9jZ0tnRHlmTXhMOVlUVTR4WTdZdnBlV2gwb0xmRjhDQXc1NW0zNjFKODZsOXEyUUE4WnMweXFNR1NBLWNGRVQ5ZlpVVE1DMUE?oc=5",
+    "published_at": "2026-12-18T02:30:00Z",
     "language": "zh",
     "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:52Z",
+    "updated_at": "2026-12-18T03:44:52Z"
+  },
+  {
+    "id": "db2324511a710f0b",
+    "leader_name": "Lee expresses condolences over",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-17",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "President Lee expresses condolences over Peru landslide during state visit 헤럴드경제",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3S0MtWnRzaTdkV1E4dnhmd0pyS1NhbHQ5aGh0T3pHaUFWM0pfRWgwSEx3azFvSTU4bGZkbkhlQkE3U3RCVndIWDF5am1FdWFMYkxNeHRndw?oc=5",
+    "published_at": "2026-12-17T19:44:24Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:51Z",
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "32e9d5a1563ff057",
+    "leader_name": "Tinubu",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-17",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "President Tinubu for two day working visit to Kano Friday AIT LIVE",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTk1FaXl6N2Z5WTdVS0p1bWJmUTFKdTRZZE5ydDhwR1F5dGh5QzdUNGhCck94a1Z5VlVjSlRKSVFJZHpyV3JQV0tIRHg2bjBwUDRqNTRZQWF2eGRwZzJWWGJEdTFZVWxYeEFaRS0xLVdBZWt5MmpEdnJ4Z0IzSWJYNA?oc=5",
+    "published_at": "2026-12-17T16:06:06Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:51Z",
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "1b616af614ec8dad",
+    "leader_name": "Narendra Modi",
+    "leader_title": "",
+    "country": "India",
+    "origin": "New Delhi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-17",
+    "event_type": "other",
+    "destination": "",
+    "summary": "PM Modi concludes four-nation tour with \"historic\" Belgium visit; India signs trade deals with EU, Canada, US ANI News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc1hQcXo1TFJheTdvek1xaU4xMm5ZLUhhT3ZNd3hmVEk5UERwODlieFlKM1VyRWtYU3g2RHZPYXNpWVNFREUtWDN0V1ZwbFM1UjRvNFZUUThPWDJMZ0tSMF9rZlBnenN4cThjVWpaZ2pkX1dFWnZOVU04X19xOEZZNlVQUVhHX3Vaa1FLblNMQjBKbGRNVzZEVlRJX2lScXVDdlRSbTZDOGdsZzZYSkRPc290ay1abVJxdUpaWHBTV3VUckJnRVFSQVdpZ3N6bk1TWmRsOWtVaGZEMFZyWnl3SEZoUk9nVkZzODg5el9Cdw?oc=5",
+    "published_at": "2026-12-17T15:46:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:51Z",
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "83c68a8dfd036f0e",
+    "leader_name": "visit",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-17",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Tinubu ​‌‌‌⁠⁠‍‍⁠⁠⁠​‌​‌‍​‌⁠‌​to undertake 2-day working visit to Kano Galaxy Television",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ2l1R2p0YjVCWFFIWE1jZFVTaS1ORWowRGV1c19FdFc2bU5sZGQ2SklLZlU5bUl3WGJPcEpyMTRlTURORGRhek5zWEpLLTZ4ak4wZENJaG9fY1h6T0h1Tmo3cmJlOXQzWkNHUmkybnNnZGdCMUN2b0JyV1hjWWs5VVhwU0V5Tl9mVzBjdVBYanljWlRRNlFz?oc=5",
+    "published_at": "2026-12-17T14:36:32Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:51Z",
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "88efd068e113e27d",
+    "leader_name": "习近平",
+    "leader_title": "",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-12-17",
+    "event_type": "other",
+    "destination": "",
+    "summary": "习近平结束出席二十国集团领导人第二十一次峰会回到北京 央视网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qQWpKQ1k5WnVsZUUxV0oyQjZSVTVpRDNZR0JVMjEyWUtuREU3VzJFNlZPOWpWMlB4N1hfbGFUWWlfbFA2YVhhTjNYVklfaFJpT1QwajZsR1JBa0FpbFBXbndkOVdCX0drRzdRekQ4QUZRVFA2STgzeA?oc=5",
+    "published_at": "2026-12-17T11:25:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:52Z",
+    "updated_at": "2026-12-18T03:44:52Z"
+  },
+  {
+    "id": "edc8cde6c9cf4e6e",
+    "leader_name": "Tô Lâm",
+    "leader_title": "国家主席",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-17",
+    "event_type": "other",
+    "destination": "",
+    "summary": "越南国家主席苏林在G20峰会期间会晤中国、印度、新加坡等多国领导人 东盟头条",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EM0hoM1FWTzh5ZEY2UDEtRk9WWEw1dVJ1MTk0MFA2cVY3R055dnBHUWxLT0FxWWMwMUMxYWJMMnFfNnE3YlFITTFyVQ?oc=5",
+    "published_at": "2026-12-17T07:58:08Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:52Z",
+    "updated_at": "2026-12-18T03:44:52Z"
+  },
+  {
+    "id": "a86720d5c239bd0b",
+    "leader_name": "To Lam",
+    "leader_title": "President",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-17",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Minister Le Hoai Trung: The working visit of General Secretary and President To Lam marks a milestone and adds new impetus to Vietnam-US relations. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLXhyc3BmUFdWYnJ1ZUFyMFZQVVRfVVhSbmtyMFJ2ekVlLVhaQm5BNzRGYVVneVpyU2lWTkd0bnhaSlJuRmNldmQ0ZWtyXzlvQzJvRExyQWVxdnlvOE9STW1PN2JyekcwTUJ6bkxZRXJDejhxY0NaWHZTY2sxSnFWbmQtbXVXMG55SzVRRlhWQkZqUHZ3WFBZTVdQanM5Q013aGxFTk0wMjdPYURVdWxjVkt0VU1XRWZoY3p4c1JYLVpsVGZIY3g1N2lnUU5OOFFuMkh2NG9tOE1oR2RKSS11c3JQbHBjREJLMGhzTWo2MC1CckNucnBwTE9aZmJZNmVPTHc?oc=5",
+    "published_at": "2026-12-17T05:33:26Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:51Z",
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "abb8e6a61213569f",
+    "leader_name": "",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-17",
+    "event_type": "working_visit",
+    "destination": "China",
+    "summary": "Government to continue funding shelters in kindergartens next year: Prime Minister pays working visit to Kharkiv region Кабінет Міністрів України",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNLWV0Z2xQY3RZQmpkcEFQbVh1MWQwNzRCLXhWX0duRGp4YWo5RU9iblQ1cWRLdEdoOFF6YjBiWmxMdVduTGE3VFhEb3BicURHV245VVoxSmZXc24tbmtXRDNCRHhUejh1S1ByUGpSbVczWFFMem0xbmp4U3lseVU2a3BaTk5tX3RvNk5qV2N0Y191cXVlM09MTkRZQWxCR0dFaXZRTUFZYVZpWUw0NEhjc09na0hHY2pRdnNwVGZIUUcwMkxfVk1oSjBaZW9Talo1QTlsY3RwVzVIczNfckFCVVlZbEJxMkE2TDFaZlFsdFRQd0o0M2pCQzBMc0hMb3BFZk1MS2E0QmQ?oc=5",
+    "published_at": "2026-12-17T00:38:36Z",
+    "language": "zh",
+    "possibly_special_aircraft": true,
     "created_at": "2026-12-17T04:27:03Z",
-    "updated_at": "2026-12-17T04:27:03Z"
+    "updated_at": "2026-12-18T03:44:52Z"
   },
   {
     "id": "85e2d01cb2b33528",
@@ -35,7 +206,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-17T04:27:01Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
+  },
+  {
+    "id": "4101f2daef2ae275",
+    "leader_name": "习近平",
+    "leader_title": "",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-12-16",
+    "event_type": "other",
+    "destination": "",
+    "summary": "习近平圆满结束出席二十国集团领导人第二十一次峰会 央视网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9WWTBTX2RtODZUVk9DS2lqVVZzSzJoMnc1V3VoSzlhdVgxU2U2dmhSU2FOQW1ROXNBbEZtT19rcmstYjZQZHJMU3VGRGswa1REc3IweUxzWC13cHdYOGxnb3Fvdm1EWlpxc1lWQjk1c21aRGtXX25Jdw?oc=5",
+    "published_at": "2026-12-16T17:40:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-18T03:44:52Z",
+    "updated_at": "2026-12-18T03:44:52Z"
   },
   {
     "id": "8f549fb123f8d4ca",
@@ -54,7 +244,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-17T04:27:01Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "c89f1e7eb8de82f3",
@@ -73,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-17T04:27:01Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "ff98ca8ec0cc4530",
@@ -92,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-17T04:27:01Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "d93db394a4bfdc24",
@@ -111,7 +301,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:54Z",
-    "updated_at": "2026-12-17T04:27:03Z"
+    "updated_at": "2026-12-18T03:44:52Z"
   },
   {
     "id": "e7ea0e7f381e7441",
@@ -130,7 +320,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-17T04:27:03Z",
-    "updated_at": "2026-12-17T04:27:03Z"
+    "updated_at": "2026-12-18T03:44:52Z"
   },
   {
     "id": "bc66169339bd8833",
@@ -149,7 +339,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "6431f76fd3b5dda2",
@@ -168,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "5084984c0170fd64",
@@ -206,7 +396,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "f79f5415aa1daa64",
@@ -225,7 +415,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-17T04:27:01Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "9c41c30606de3a3f",
@@ -280,9 +470,9 @@
     "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGpFZENKNkhsc2NYbUhONE90UGN2T3Z3M1FkMG9XUktZbndxUjluUGoydHlzQXpYSF9sTEM4bFFRd3o4ekw1MlpzV0tXQ25VeFlSczN3aXN1YS1ZNHowS1YydkROVTduWXdiTHBTNzlDdTloQ2szWl9Dbi1kb3pKU3h6Z0IxMjRpVVVKQUFCdHlNODFZc2xFZldta0paYWFWZ3V0ejN0RHZMQm1OMjIwU20wbkcxRmJqSVgwRXZmaEg?oc=5",
     "published_at": "2026-12-16T02:49:53Z",
     "language": "en",
-    "possibly_special_aircraft": false,
+    "possibly_special_aircraft": true,
     "created_at": "2026-12-16T10:52:53Z",
-    "updated_at": "2026-12-17T04:27:03Z"
+    "updated_at": "2026-12-18T03:44:52Z"
   },
   {
     "id": "c42e06ba4d73eb9a",
@@ -7901,7 +8091,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-05T04:51:28Z",
-    "updated_at": "2026-11-05T04:51:28Z"
+    "updated_at": "2026-12-18T03:44:51Z"
   },
   {
     "id": "94489292fba7ecbe",
@@ -12708,7 +12898,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-17T04:27:03Z"
+    "updated_at": "2026-12-18T03:44:52Z"
   },
   {
     "id": "6525dd8a718bb919",
