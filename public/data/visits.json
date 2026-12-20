@@ -1,22 +1,155 @@
 [
   {
-    "id": "5d8f1a6ce9338d6b",
+    "id": "7070b9ee9dcaaba5",
     "leader_name": "",
     "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "conference_attendance",
+    "destination": "",
+    "summary": "Lee heads home after G20 summit, talks with Fujimori, Trump The Korea Herald",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Wm9sSVhTTi1QaEktWGdORGxIU2tnT2JPSlhMd3ZFZnV5eklaT3dmQzRidjJ3SnBPaEVnMWFPeTVtckdwbmdvelBReFpVRDhXN1dpVW9Tdw?oc=5",
+    "published_at": "2026-12-20T02:36:06Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:53Z",
+    "updated_at": "2026-12-20T03:25:55Z"
+  },
+  {
+    "id": "63898a3ee8d810a3",
+    "leader_name": "Lee Jae-myung Walks",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "conference_attendance",
+    "destination": "",
+    "summary": "President Lee Jae-myung Walks With Traveling Press Corps Day After South Korea-U.S. Summit; First Lady Kim Joins 뉴스1",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Mei15TzMyRUhlWW5rakFpRU1SY1JXZkZtQWk0cldPSFFiSmNLYldhTG43NjNvTmZ5VkxFZ3pPUEZPM3lhMFJiT0xodnZRQS00OWozVkx3?oc=5",
+    "published_at": "2026-12-20T01:37:34Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:53Z",
+    "updated_at": "2026-12-20T03:25:53Z"
+  },
+  {
+    "id": "0d08581ff8f43b41",
+    "leader_name": "Lee Heads Home After",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "other",
+    "destination": "",
+    "summary": "President Lee Heads Home After U.S.-Peru Tour, Broadening K-Defense and Shipbuilding's Reach 파이낸셜뉴스",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBINFBaV3NOZW85WlpCT2FGWFJlRUVjS1dLb3hiVlEwTm0wUlEyWGJUYVpQZUZVcVBPdko5V29zQlZIWUJxRG5jMmJzQkFjVEhLVkp0eTBOMVM?oc=5",
+    "published_at": "2026-12-20T01:20:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:53Z",
+    "updated_at": "2026-12-20T03:25:53Z"
+  },
+  {
+    "id": "3eec9aa97e418b98",
+    "leader_name": "Donald Trump",
+    "leader_title": "President",
+    "country": "United States",
+    "origin": "Washington, D.C.",
+    "origin_inferred": true,
+    "visit_date": "2026-12-19",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Donald Trump - Latest news, photos and analysis of the former US President - The Mirror - Page 160 The Mirror",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RWs0eXhxTTRNWHRXWk9fYUNfeHIxWXM5Wjg4VTROLTFNQzJGUXNyMk43WkhxS3hsTWxUZzM3QW9hUmJMWHhwUWVDUk43MWM5RG5YYVRnQi1HTDhvMWZpZ3NCeV8tX0FVNzQxSmliT2o?oc=5",
+    "published_at": "2026-12-19T17:29:58Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:53Z",
+    "updated_at": "2026-12-20T03:25:53Z"
+  },
+  {
+    "id": "e7093a491c5dff9a",
+    "leader_name": "国会",
+    "leader_title": "主席",
     "country": "",
     "origin": "",
     "origin_inferred": false,
     "visit_date": "2026-12-19",
     "event_type": "other",
     "destination": "",
-    "summary": "韩美领导人会晤 韩联社",
+    "summary": "国会主席陈清满访问岘港，慰问政策受益者家属和功勋人士。 Vietnam.vn",
     "source_name": "Google News - Chinese Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4Q0VyWGlSNS1VcFFvRk1BRVdJU2VWVkZBbDJ4MzhKdDJTbzFaVmJHZ1FQVGVvemc4NDlrNnVFU1BSbU5tYWVSbFhtRmdHOEdQQ3Itb0JDenJXS0J6QTFaek9UUmRxc1B0YXE5OG5Eb0YxdkFPNmc?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMDE3VWFLMTNVUjdCRXVrbTBVd1RfeTg1cEs1YUloYm9PNXpja1QwT0VvZXFoWkplTzRqY3ppRXBTY2tCV05Ja0pVc1NDT3VXTGtReTdORUo3dTFCZkRxb28yb3hHZmRhcVR4OHdqcHFPSkxJN0JjWS1kOWxmTkttUFlyekNRcURSZzhvTW5zWHdpWUNnZEMwSjY1X2VIbzVaOEV4T2NiWS1OSGJJdldkekRSWHA1bU54TFk0?oc=5",
+    "published_at": "2026-12-19T13:52:20Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:55Z",
+    "updated_at": "2026-12-20T03:25:55Z"
+  },
+  {
+    "id": "7e643e8290fb83c4",
+    "leader_name": "特朗普",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-19",
+    "event_type": "other",
+    "destination": "",
+    "summary": "朝鲜召开重要会议，特朗普总统谈及再次会晤。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzU5SHI5NGZqb2h4b3k1Zmg4QllacnZYT29HMkZSUDNwZkIteXBFRllJSTdhc3M4Rk91elhURGhnSnhfVDN1Z013MXZuWll3LUhiMExsRE9oSmJRTDY3RElCRTUtY3BzNzBxU0s3cnU4bDJMYmx4cXVvQURSWll3RlFzbS12eGxhbFdUZXlSQnpQRkhhSDZIQmYtbU90aHlpaWYxVGdvUkxFUQ?oc=5",
+    "published_at": "2026-12-19T05:51:28Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:55Z",
+    "updated_at": "2026-12-20T03:25:55Z"
+  },
+  {
+    "id": "e4a22b1133edfc6a",
+    "leader_name": "华前后周",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-19",
+    "event_type": "other",
+    "destination": "",
+    "summary": "李克勤|尼克松访华前后周总理两次密访越南朝鲜 乌有之乡网刊",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PU1QwV1ptZ2ZfNWZJcjY2aGdQbDBBeDRuVmNZQi1OZENmeWdxZ1NobzRuNmh3X1A3Ty02cUhJbjRaSG5JM204b2FUbDB0eU85LTVDMW1EQVFaUHZJQTgyZDBadjk3OGNqeXc?oc=5",
+    "published_at": "2026-12-19T04:02:36Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:55Z",
+    "updated_at": "2026-12-20T03:25:55Z"
+  },
+  {
+    "id": "5d8f1a6ce9338d6b",
+    "leader_name": "",
+    "leader_title": "president",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-19",
+    "event_type": "official_visit",
+    "destination": "Vietnam",
+    "summary": "Israeli president arrives in UAE for official visit Yeni Safak English",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkg2MzBKVFJGQjBLeDgwQWVNODFPWkdISk1mSlJ3YXJsVXRaRk5DT3dELUJlYzE4UGoxWlJ0YnN4Z2p4OF83MDJZcUFLVU5iY1NsZlpoMDF2MXRiaG9BRnZkS1g5TnJjWTgxdUQweHM4QnFYVVB1R0Q3d0FZMkJDYXhnRllyN2U1cThfb2pMUTRwZU9L?oc=5",
     "published_at": "2026-12-19T01:17:33Z",
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:33Z",
-    "updated_at": "2026-12-19T03:40:33Z"
+    "updated_at": "2026-12-20T03:25:55Z"
   },
   {
     "id": "5609ae9f6adc2053",
@@ -35,7 +168,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-20T03:25:53Z"
+  },
+  {
+    "id": "b359d382f006d9a4",
+    "leader_name": "Trump",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-18",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "WATCH LIVE: President Trump meets with South Korean President Lee Jae Myung Fox News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12NzNNM3BQSWxDaGhDWlJJN2JiVVF0eUhBLWhmM3FzTzZCNUdlXzNjTDBmLXBuZlJtcDk0Sk52TGpSdU9fRXFDNG96NTRJWTVQcURmNi1R?oc=5",
+    "published_at": "2026-12-18T20:45:31Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:53Z",
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "b8034b360d15a0ec",
@@ -54,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "e31e33f13f17cba2",
@@ -73,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "c09265d3a489b9b8",
@@ -130,7 +282,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:33Z",
-    "updated_at": "2026-12-19T03:40:33Z"
+    "updated_at": "2026-12-20T03:25:55Z"
   },
   {
     "id": "f657285a73cde018",
@@ -149,7 +301,26 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:33Z",
-    "updated_at": "2026-12-19T03:40:33Z"
+    "updated_at": "2026-12-20T03:25:55Z"
+  },
+  {
+    "id": "53b2bf13cf514c2c",
+    "leader_name": "Mr Khanal",
+    "leader_title": "Foreign Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-18",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Press Release- Hon. Foreign Minister Mr Khanal to visit the Syrian Arab Republic and the State of Israel Ministry of Foreign Affairs Nepal",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDNZZkkwamVJWmdwM0RsNHRoWm43NHBOQXdaaS1uTjFGSGxBdXVrNTJlNXJYZ1AwTjJQSUl4U3d3U2FGUG1hTnJ2ZHBhQ01Cdzk0cTJ4ZVZadXdfNTlKX1JYejNZTmVZeENSelZ5OVhDZE5uU042U2VpMXJ2Sm10aW9R?oc=5",
+    "published_at": "2026-12-18T06:21:03Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-20T03:25:53Z",
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "dbac9f6dbe64a8c4",
@@ -168,7 +339,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "1e5259562e0cdce3",
@@ -187,7 +358,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:33Z",
-    "updated_at": "2026-12-19T03:40:33Z"
+    "updated_at": "2026-12-20T03:25:55Z"
   },
   {
     "id": "37d9f3b510c5e2bd",
@@ -206,7 +377,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "7c932f1e2c065fa0",
@@ -225,7 +396,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:33Z",
-    "updated_at": "2026-12-19T03:40:33Z"
+    "updated_at": "2026-12-20T03:25:55Z"
   },
   {
     "id": "161ad42e9af5afd7",
@@ -263,7 +434,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-18T03:44:52Z",
-    "updated_at": "2026-12-19T03:40:33Z"
+    "updated_at": "2026-12-20T03:25:55Z"
   },
   {
     "id": "24ef232039bf1a8f",
@@ -396,7 +567,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-20T03:25:53Z"
   },
   {
     "id": "88efd068e113e27d",
