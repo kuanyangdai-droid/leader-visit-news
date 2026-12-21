@@ -1,22 +1,193 @@
 [
   {
-    "id": "7070b9ee9dcaaba5",
+    "id": "fec1afcc3f322004",
+    "leader_name": "chef",
+    "leader_title": "president",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-21",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Singapore pastry chef in Oman welcomes presidential delegation with taste of home: pandan chiffon cake 联合早报",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVUhiMC1SMWlIX0RXSlM2Y1NBUS1nUlU2NjFSUG11YkZDVTRabDY2UU9JN0VSWDJLTFpkTnZETnRBdlVjcWdaNmpGSlZaZndLeVoxMXM3VnRQZTRjTWtKV1owVFBydVJKbDZBNUtRTVJOaUt4ZkQxWkQyS0ktNGdJVnBRVS1hVFZjYlBIc3FNOVI5OTJ0VXprRGUtM29laW12ZTdGRWZlN1RTUkpseTE1NDJ5SEVGNVg2elVDY2pUaDkwUFhlVVFWZ25BMjBCWk0?oc=5",
+    "published_at": "2026-12-21T01:05:38Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:10Z"
+  },
+  {
+    "id": "1f134d6e0c5b70ad",
     "leader_name": "",
     "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-21",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "N. Korea's Kim heads home after major state visit to China AFP.com",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tNzUtU19vS19mMklhY2VPZmdoR0JrS0ZBRDhEejhVcmtrbmc4N3hsSzZYNXVBTlk0ejN6ZXl6MGJVSFlmdEE0aXlnOA?oc=5",
+    "published_at": "2026-12-21T00:24:04Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:11Z"
+  },
+  {
+    "id": "d6165c3a0a988f82",
+    "leader_name": "Lee Returns Home After",
+    "leader_title": "President",
     "country": "",
     "origin": "",
     "origin_inferred": false,
     "visit_date": "2026-12-20",
     "event_type": "conference_attendance",
     "destination": "",
-    "summary": "Lee heads home after G20 summit, talks with Fujimori, Trump The Korea Herald",
+    "summary": "President Lee Returns Home After G20, Peru Visit and South Korea–U.S. Summit; Han Jun-ho Not at Welcome Ceremony 파이낸셜뉴스",
     "source_name": "Google News - Global Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04Wm9sSVhTTi1QaEktWGdORGxIU2tnT2JPSlhMd3ZFZnV5eklaT3dmQzRidjJ3SnBPaEVnMWFPeTVtckdwbmdvelBReFpVRDhXN1dpVW9Tdw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YVTRaQm9tU1NzbHFKNTgzeXZjZHlmM2VmQXpNR3BINGtONDhnbEpiMkVpNXVWejdwem1tV3gwRTRsajJLenZ2Wm5vOXM2M1BQSWttX2N4ZnE?oc=5",
+    "published_at": "2026-12-20T23:27:42Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:10Z"
+  },
+  {
+    "id": "a884bf8f25ccb60d",
+    "leader_name": "Shavkat Mirziyoyev",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "President Shavkat Mirziyoyev to Pay a Working Visit to Russia yuz.uz",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FbUNYa25JNFVtcC1uUnBYZUhIM1JIUDdSN2d0M2ZlTEhoVENDVUM5eENTd3VQUlpseE55cEVVQ2I3QmRSUHF1NDVn?oc=5",
+    "published_at": "2026-12-20T14:34:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:10Z"
+  },
+  {
+    "id": "4f6e8bd008f5e730",
+    "leader_name": "会常务副",
+    "leader_title": "主席",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "other",
+    "destination": "",
+    "summary": "国会常务副主席杜文谦访问胡志明市大主教宫。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWtJMGJoeUxGV2JORnFNWjZTMm83cDhwN1hXalVMWXVBRVRLN0dZTFlpNHV3dlpOdDFkZWNFblRkVWdTMlFjQk9rWWt1YmNyNm5SMXF2OGlOeEJhaXRSbUtPeGtBZDhKOFhsakVqeHJDSllCMFp2MnNUcWZRSnR5UVFFVmtOLXVkQTlNRHRsQnZ4WVlJUFFVeEZfY3pFMmZ2RzBrSE0wcw?oc=5",
+    "published_at": "2026-12-20T13:13:25Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:11Z",
+    "updated_at": "2026-12-21T03:45:11Z"
+  },
+  {
+    "id": "24928711aa3e423f",
+    "leader_name": "国委员会",
+    "leader_title": "主席",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "arrival",
+    "destination": "Vietnam",
+    "summary": "中国人民政治协商会议全国委员会主席王沪宁抵达河内。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTBHam8wM1hGR2EtNXlpMUtVLUhWRDRwOTFLV18xejQ1NVVBZmY1R0phNTh1c21FNGs3Smw4ZFRyaGVnWWU5UXNHMnpQME9zU3RaeWVPVmhmMWpMS0wxaXV0TDZodWx4d2lXR2hubUw4LWdoVWZLZnBhZkpFYnZpLWtBbDRVMjllZHZmUzh6ZTAtM2kyZGdzN0dB?oc=5",
+    "published_at": "2026-12-20T10:45:33Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:11Z",
+    "updated_at": "2026-12-21T03:45:11Z"
+  },
+  {
+    "id": "be25a043ffb227aa",
+    "leader_name": "of Singapore. Maktoum bin",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "Maktoum bin Mohammed meets with Prime Minister of Singapore وزارة الخارجية الإماراتية",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSXBhck5ZM21xWVBRSEN2SGtGRUVLdWJaQ0hfWlR5M2ZGNUhQQmRKN1U4Q3IxVVdlb3NUN0pSRU93TVRYV0VRTkg4S0M4UDBReUkwOEpIY2tPX2Q1MnlzaUVtRWFNdmRHdUY2MlJQaXJISkpRektHWkpHZ2VIdTVQZkxEcWk2b2xEekdV?oc=5",
+    "published_at": "2026-12-20T09:13:08Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:10Z"
+  },
+  {
+    "id": "528750d6726b0303",
+    "leader_name": "Murmu holds talks",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "other",
+    "destination": "",
+    "summary": "President Murmu holds talks with Romanian counterpart, pitches India-EU FTA to boost trade and jobs DD News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOU1XOG9tQUpKX0NOdGt3MGFJRzFxRGQxQzJOa0tDd0k5VFZvWVp2YW9CZV9NZDE2cVpSb211YU5pbXQzZUJFWjVZclZJSGxUZi1YRVhHRnZIQlNtbUc0d3pRVDBHMDZRYngyb2JfV2p6ZmpvZFRNSU5uTkNBLWpQaXlwbXNOQWw2S0JvRHBQN2FtOTFPNmhqMGR3LVc3Y2ROUUY5T25zcEw1dGJlWFFpTXFja1U3cUo4R0hnSDlVam5OUQ?oc=5",
+    "published_at": "2026-12-20T04:01:22Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:10Z"
+  },
+  {
+    "id": "7070b9ee9dcaaba5",
+    "leader_name": "",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "President of the Republic of Uzbekistan to pay a working visit to Russia Uza.uz",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVRUF9FV3VuRVNPN3BCNk1UV1lEYjdhZDZMdkpFTlBodExGcDd5bndOYVctMW1GNzd6MVVhYjZ2QVlFd3gteUZKeG9TSFRGUEVQaHhHbUh2aFl6WG5UUkF4MDhmbExReDUwSWI0Tnl4eElaY2VBWkszX0ctSHVsME9kVUFwNHFyNk4zeUZDMDcyN3lCNkdJa0lWTEhEWW5mSjJyTm9B?oc=5",
     "published_at": "2026-12-20T02:36:06Z",
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:53Z",
-    "updated_at": "2026-12-20T03:25:55Z"
+    "updated_at": "2026-12-21T03:45:11Z"
+  },
+  {
+    "id": "73023c9192689a91",
+    "leader_name": "filly",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-20",
+    "event_type": "other",
+    "destination": "",
+    "summary": "'RB Burn The Bill' becomes first filly to win UAE President’s Cup for Purebred Arabian Horses in Italy وزارة الخارجية الإماراتية",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUxPc0VVdmktYWhMTEowU1ZQODBCdzFsMFJmbzM1LWJRTFhKTjVJa3RaMEdrMTdGN3lLanJkQWJSNXVldG1zWEFTVEhSZHF0MDVfZG5xbkd4VXlhSDk2VnliMUFobk9Wb3B5SHJLUzRyMXpjeFFLck95WEJhOU9UbUVR?oc=5",
+    "published_at": "2026-12-20T02:18:30Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-21T03:45:10Z",
+    "updated_at": "2026-12-21T03:45:10Z"
   },
   {
     "id": "63898a3ee8d810a3",
@@ -35,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:53Z",
-    "updated_at": "2026-12-20T03:25:53Z"
+    "updated_at": "2026-12-21T03:45:10Z"
   },
   {
     "id": "0d08581ff8f43b41",
@@ -54,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:53Z",
-    "updated_at": "2026-12-20T03:25:53Z"
+    "updated_at": "2026-12-21T03:45:10Z"
   },
   {
     "id": "3eec9aa97e418b98",
@@ -73,7 +244,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:53Z",
-    "updated_at": "2026-12-20T03:25:53Z"
+    "updated_at": "2026-12-21T03:45:10Z"
   },
   {
     "id": "e7093a491c5dff9a",
@@ -92,7 +263,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:55Z",
-    "updated_at": "2026-12-20T03:25:55Z"
+    "updated_at": "2026-12-21T03:45:11Z"
   },
   {
     "id": "7e643e8290fb83c4",
@@ -111,7 +282,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:55Z",
-    "updated_at": "2026-12-20T03:25:55Z"
+    "updated_at": "2026-12-21T03:45:11Z"
   },
   {
     "id": "e4a22b1133edfc6a",
@@ -130,7 +301,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-20T03:25:55Z",
-    "updated_at": "2026-12-20T03:25:55Z"
+    "updated_at": "2026-12-21T03:45:11Z"
   },
   {
     "id": "5d8f1a6ce9338d6b",
@@ -149,7 +320,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:33Z",
-    "updated_at": "2026-12-20T03:25:55Z"
+    "updated_at": "2026-12-21T03:45:11Z"
   },
   {
     "id": "5609ae9f6adc2053",
@@ -567,7 +738,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-20T03:25:53Z"
+    "updated_at": "2026-12-21T03:45:10Z"
   },
   {
     "id": "88efd068e113e27d",
@@ -605,7 +776,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-19T03:40:32Z",
-    "updated_at": "2026-12-19T03:40:32Z"
+    "updated_at": "2026-12-21T03:45:10Z"
   },
   {
     "id": "edc8cde6c9cf4e6e",
