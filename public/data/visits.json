@@ -1,22 +1,79 @@
 [
   {
-    "id": "fbbb7065ea247bd4",
-    "leader_name": "",
-    "leader_title": "",
+    "id": "f12554aba8024026",
+    "leader_name": "Trump Participates",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-22",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "President Trump Participates in a Working Visit with the Prime Minister of the State of Israel The White House (.gov)",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFA5RzRnNmhhd0FUaG1Lci12NGYtZ2ZRQnVNZHRIaFhHRURDdEpOV1VNS1hBczMwcjh5bWZKQkhjZ0RtODJCUGpPUi02UmhlY1BpU0ZCcFY5Q3RodWNyNzNwQ0FfT2dDOG5NRldQb21Uc041VzFJalFlTVR1WGJsSk5nd0FGN09PelBNVXpOR3I0SFdPcG5WV3lubmJ6TWh0dlp2LVBIb3NkaWVyX2ItTnB6aEpOUFJpaEdlVkhJb0ZJNkczZHhrTw?oc=5",
+    "published_at": "2026-12-22T23:48:31Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-23T04:35:45Z",
+    "updated_at": "2026-12-23T04:35:45Z"
+  },
+  {
+    "id": "dd17ef11f915b0db",
+    "leader_name": "receives Belarusian Ambassador. National",
+    "leader_title": "President",
     "country": "",
     "origin": "",
     "origin_inferred": false,
     "visit_date": "2026-12-22",
     "event_type": "other",
+    "destination": "",
+    "summary": "National Assembly President receives Belarusian Ambassador Nhan Dan Online",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUFZjUVZlNkM0VDZWNnQ3R3FERDctRGJvcDdFZk9vemN0dk9id2VVM003Zjd2SEtqN1NOTDBCb2ZFVm9ndWNreE1JbmxEZUZwVHk2QjRwSmJHX2dCR1hDdEJKR0VCa3dZSVg0MWY4ZlpyVGR5T1B6YWNMbjVSMzR0bGVocWNoM1F5SkFkT0cwSUxjdEY1Qmt1enY5a3o?oc=5",
+    "published_at": "2026-12-22T14:34:18Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-23T04:35:45Z",
+    "updated_at": "2026-12-23T04:35:45Z"
+  },
+  {
+    "id": "d744c1c2c5f48088",
+    "leader_name": "of Turkmenistan Paid",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-22",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "President of Turkmenistan Paid a Working Visit to the Russian Federation — Turkmenistan: Golden Age Türkmenistan: Altyn Asyr",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUzZsc1pRRmpwMjRMXzlkX09XdThfTkxRejAxRjd4Y3JZVVpoaS1Nb21tUkdjRHQ3OVZ2a25ZNWY1Qm1DZk5UU3dfNXRLTE9qaHR6cTJhZ0JrUDJPSFJqSU5FRkplTU45VW5jNHBrZVZ5d1ZlQTItdzZZRkswb2pOZk5seWgzLXI1UG1oOFhQTjZYU3VyMWVtQzdJa05NNzRONXNwMzhRd0V6MlZlOW92MEVueHZnUQ?oc=5",
+    "published_at": "2026-12-22T07:27:12Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-23T04:35:45Z",
+    "updated_at": "2026-12-23T04:35:45Z"
+  },
+  {
+    "id": "fbbb7065ea247bd4",
+    "leader_name": "",
+    "leader_title": "president",
+    "country": "United Kingdom",
+    "origin": "London",
+    "origin_inferred": true,
+    "visit_date": "2026-12-22",
+    "event_type": "conference_attendance",
     "destination": "Vietnam",
-    "summary": "王沪宁对越南进行正式友好访问 ThePaper.cn",
-    "source_name": "Google News - Chinese Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9URGJxYmhFLWdhRjQxeW9WamlXZ0xPNHRTaXNHdzF3VFc0MzlTLWpnWFpSazY4dnEtSUFVZm05dmRaT3RZTmdJck1OZFZyT1MwSzhCeHV4WTJrWWxMY0I1Ug?oc=5",
+    "summary": "The Guidelines for Industry were launched by the Governments of the UK and France at the 3rd Pall Mall Process Conference in Paris on 11 November 2026.",
+    "source_name": "GOV.UK FCDO",
+    "source_url": "https://www.gov.uk/government/publications/the-pall-mall-process-guidelines-for-industry",
     "published_at": "2026-12-22T02:18:12Z",
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:14Z",
-    "updated_at": "2026-12-22T05:19:14Z"
+    "updated_at": "2026-12-23T04:35:47Z"
   },
   {
     "id": "d2dca7ca24c31ee3",
@@ -27,7 +84,7 @@
     "origin_inferred": true,
     "visit_date": "2026-12-22",
     "event_type": "meeting",
-    "destination": "",
+    "destination": "Vietnam",
     "summary": "越共中央总书记、国家主席苏林会见中国全国政协主席王沪宁 Thông tấn xã Việt Nam (TTXVN)",
     "source_name": "Google News - Chinese Leader Visits",
     "source_url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNSURzWUFTLVNZdFQ3TkFEX3czNnNoOVVxMXZzM2ZaeFFWWWtubVI2N3dRS0R3Mkl3Sjl2QnBydWdEcG1rc3RPTzJsQmpyNkpTZ0sxMU42SnZGdHRsdUhIakk0aHh6cjRoeHB6andsdElzVzRxSjdpY0dvVWhKdjlhd2JsTjQ4RThWNEJ2cVhxWk1VbXFIc2lPWVpqUU9pY2hLLUx6YVpHMGh1azdkODdIVVBmU0N1MnlJc1o2ZHlwLXl4WThaVThSaFZ4TnAzSW5CdlA2SDJsUHRVNExfOF8yM3RUdWRPWEpzb1ZRcVdCaUpBMDRLaUg2OVdXR2FTODRMb1ZTUXQzdWdLemZEVTZhQWsxVnNEcjJEM19nU09hS3ZMWENiR3dpeVVMb3R0aTd4WVNNSmZjcEtQblM0U3lCVEpwMnZUeHpBTUU1SThZXzZTZmFrNVBCQ01QQmFOYm1hQkpfQ3FGaFYtNFBQTWd6bEhOUVp4VXlkOHdCbmF1UG5IZWJiQUJhd1VIRGNFbDFVSHJGWDVnaFhTcWJ6eWpkc3lRZXlYcE1f?oc=5",
@@ -35,7 +92,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:14Z",
-    "updated_at": "2026-12-22T05:19:14Z"
+    "updated_at": "2026-12-23T04:35:46Z"
   },
   {
     "id": "7eb6d34a7a67b51c",
@@ -73,7 +130,26 @@
     "language": "en",
     "possibly_special_aircraft": true,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
+  },
+  {
+    "id": "d5ec83954d40e73d",
+    "leader_name": "Trump Makes an Announcement",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-21",
+    "event_type": "other",
+    "destination": "",
+    "summary": "President Trump Makes an Announcement on Trump Accounts The White House (.gov)",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk8xeExDYlR6RU8td3lOc2NkSk04bTJURTNiUHk4YjRFZWEzSENBYjZfdXJBdFI4aXBYN3BuMkQyWGVpcV9iVXZWY2ktaExsWm54N2lGSG5BU1Vlc25KRXZMOHVjXzRxcTFvUG9CcExrcGh0Mm1GNmtkblkwMjNmWjRtM2JZQUczeXE2Qkt4Y3plY181?oc=5",
+    "published_at": "2026-12-21T20:31:12Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-23T04:35:45Z",
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "41dd5383a55bea87",
@@ -92,7 +168,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "5aca9e416ef3a8bc",
@@ -111,7 +187,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "c5cceb85ca074763",
@@ -130,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "94bb28ecc26adf1b",
@@ -149,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": true,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "9592d3165a8f14b2",
@@ -187,7 +263,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
+  },
+  {
+    "id": "c0f5e3692704cb48",
+    "leader_name": "visit. Nikol Pashinyan departed",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-21",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Nikol Pashinyan departed for Russia on two-day working visit 1Lurer",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aeW9wM1FuN0FIZEZIVkY5ZjNsdjJWallnMFV0MHA1RllWeFpFZnRPU0hFYlIycTlzUmxlbzFJdEEzUjVoUm40Qg?oc=5",
+    "published_at": "2026-12-21T09:59:00Z",
+    "language": "en",
+    "possibly_special_aircraft": true,
+    "created_at": "2026-12-23T04:35:45Z",
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "7585b91b6440d999",
@@ -225,7 +320,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-22T05:19:13Z",
-    "updated_at": "2026-12-22T05:19:13Z"
+    "updated_at": "2026-12-23T04:35:45Z"
   },
   {
     "id": "fec1afcc3f322004",
@@ -250,20 +345,20 @@
     "id": "1f134d6e0c5b70ad",
     "leader_name": "",
     "leader_title": "president",
-    "country": "",
-    "origin": "",
-    "origin_inferred": false,
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
     "visit_date": "2026-12-21",
-    "event_type": "working_visit",
-    "destination": "Canada",
-    "summary": "Uzbek president arrives in St. Petersburg for working visit Trend News Agency",
-    "source_name": "Google News - Global Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BMHJhbC1mU1UwbXYyZEoxX0dCQ0xaM0J0cXRWbU43ODdGOC1ETlBYOVk0cmlsMHc1b2E2Qkgwelg1b3J0eGM4MTd0UVZRTFJDc0JIbGRsUC1OeC1ad3RtcV9R?oc=5",
+    "event_type": "other",
+    "destination": "Vietnam",
+    "summary": "越南祖国阵线河内领导人访问并祝贺了河内圣若瑟神学院。 Vietnam.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXNoV0UwcFZwbHRjdEVLZEFJRHMyME9tbWpTcDJBc0huLUJCdnlZenY3QUNlUHlpZ0cxbjU4RkQ3ZFlxaFVBT2FqNTMxMkN2VGVFaXpxSXk3dmVJM0ltS3FrdFVMbF9taTVIY2IxQjNoTXhCUU04b2RHbnUwUU5hLVhtVU0wYm85NHYzWDBwNF9DYUxkbm9OU1ZNbHNQYV9zRGxJUEsxSkl4djBhYTJv?oc=5",
     "published_at": "2026-12-21T00:24:04Z",
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-21T03:45:10Z",
-    "updated_at": "2026-12-22T05:19:14Z"
+    "updated_at": "2026-12-23T04:35:46Z"
   },
   {
     "id": "d6165c3a0a988f82",
