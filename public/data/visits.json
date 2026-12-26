@@ -1,5 +1,157 @@
 [
   {
+    "id": "f2f53a79a492c7d8",
+    "leader_name": "Min Aung Hlaing",
+    "leader_title": "President",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-26",
+    "event_type": "conference_attendance",
+    "destination": "China",
+    "summary": "Myanmar's President Min Aung Hlaing to visit China for regional summit ahead of peace conference Goa Chronicle",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0dxNXVocUg1aklvbVliMzJJb1l4THROMFJ1TVFNTmtiT1I3RWtWR1Z0cG5ELXZsYm9kci1iOHlTVWRQWUpucDVoSmpaZkwxb3VIaTBpQVZDdmZ6ZnpIS2FHdWFwclk1cEdFNlJYd3NfSE50b0JTTmIwVjYzcU9ZWXFVLXNoMG1FV2NoMnZiY0tVeHZ5WWFYc1dud25lUjVHSW8wMTBSVkg4dW1TWUxrTDFQckZhN2hkWU9EUDJB?oc=5",
+    "published_at": "2026-12-26T03:13:09Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:47Z"
+  },
+  {
+    "id": "cdd439245bd51293",
+    "leader_name": "洪玛耐",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "conference_attendance",
+    "destination": "",
+    "summary": "洪玛耐总理明日赴华出席澜湄合作会议 国防部长随行 柬中時報",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1sOEpJUnlxNV91dWV1ZUxzWk9ocjFkMk84SnJmRDU1aVVfOXhZUFdqM2IydGhwekpySTFxdUpnMXMzRklUR1Y0?oc=5",
+    "published_at": "2026-12-26T02:12:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:47Z",
+    "updated_at": "2026-12-26T04:21:47Z"
+  },
+  {
+    "id": "60a336901e812692",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "other",
+    "destination": "",
+    "summary": "State Visits 2026 The Royal Watcher",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TSXR6UDRlOHExNER5RXBHZDJDR0ZZbko0ZExMdzhNMlRjUjE0N1ZKcVUyTUgtTXdMZ3E2VjVJSy0xRENEdzlGQWJpcGVERVZvaUZXZktZbHFZUEo0czJZWEhYdGJUVkFwMmc?oc=5",
+    "published_at": "2026-12-26T00:02:41Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
+  },
+  {
+    "id": "a667135d5b66f66d",
+    "leader_name": "Min Aung Hlaing",
+    "leader_title": "President",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-25",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "President of the Republic of the Union of Myanmar H.E. U Min Aung Hlaing to pay a working visit to the People’s Republic of China to attend the 5th Mekong-Lancang Cooperation Leaders’ Meeting နိုင်ငံခြား ရေး ဝန်ကြီး",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPdHBnQlliLWk1ZmMyY3JRWGthdG1oTDc1RVgwZU5iaS1OSXFTRkVRNWRWR3Jxel9QZmtpZk5FeW9ZWHJoRndhSjNxWEswQ3YzMkVwVkYzOW5MVTRiOFdJSnphZHMyV2dKU2hORkZtdW9FalhOMDFrRS0zRi1aczN5c3ZZLW1NZlNJZVNPZ2hLNVlzT0hFZmc2NUFSemR1VEx0UXZqSXliU3V3Nk9OZlc2eXJxUzJUOVlvR3VmTWdqYkREU3NodVpnbERYU0xlMVp5ZTg1RG5yOC11dVRQQWdIcUlRR2pvV0RjRVBORHg2ZnlQZjNTNGUyVTJiTFBNM2F5RXVWQ01Ec2FJTXAxNHFERGhaaG4tbGxmNk9hRHItNHhSU1FRTHhOWmNZcmFqeFNPb0E?oc=5",
+    "published_at": "2026-12-25T16:00:04Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
+  },
+  {
+    "id": "358871e0c5cf423f",
+    "leader_name": "greet Nigerian president",
+    "leader_title": "King",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-25",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "King greet Nigerian president for di first UK state visit in 37 years GhanaWeb",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUhCOGVRMmhmWEhXVE1WMElybWVtam9CcnhaR2RhcGo5aW5janVNa1p2bl9kS3E3b3JnX1pMMFNEclVOSUx6T0xQbDdnbFJrU1BqTnJjSlZxRVd0ajFGVEFiNEYyRVNfZFgzZWxhZUFPS0RwMmVXVTIyZG94UUg0bDF2ODNzU0NLb0dPelU0X2o2czJTaXpQblM3VnNsRlZ6WGhOa3dmZEJqaGNEVVdieVdGWGJOSkxvSktYSkFQdHFqMjhEUmVSOHBn?oc=5",
+    "published_at": "2026-12-25T13:02:18Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
+  },
+  {
+    "id": "b44a4094579a495d",
+    "leader_name": "Tinubu",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-25",
+    "event_type": "working_visit",
+    "destination": "France",
+    "summary": "President Tinubu To Embark On Working Visit To Paris Galaxy Television",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclF2T0ZKZ3hTV2pOUDFfeDFDYUhIM3JRMnBpN2lSN0s0WGhvYWVpSTFxYXVodXVKcUFvVXltNHFWNjBDZUx5WHVNRWxRTFI4cWtmbmR3ZTZwbndXUl80UlNVT0hIeGF1djF0NmJtbkVObmpVNlBqenFnU0VydlpfNVk3RWlGZ0JzVDdEZzdIbWMzbXZfR1RLZG1rbGNjenRL?oc=5",
+    "published_at": "2026-12-25T10:11:30Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
+  },
+  {
+    "id": "5e8b0e721ebbb4f1",
+    "leader_name": "Guy Parmelin receives ceremonial",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-25",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Swiss President Guy Parmelin receives ceremonial welcome at Rashtrapati Bhavan DD News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMENlNUdvVXNld3JEa2FzSWd1TTJRSjJWVGxmZ2poVFZUYzVBQXAtemRMcTViaFFWOGRWNVRNdl96S1lsWFo4Qjc1U2NsYVlZQktUTjRkUmhvM1ZSVGdLckVFVTBOX1R3dG14cktpSGRMMkZtMEp4b3RSMlVEZmJ0STA3Z0ZuN2g3Y2czLTZvOWJGZXFnOTJRcFoxbmZDZHE5eFp5SlVoaw?oc=5",
+    "published_at": "2026-12-25T05:16:19Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
+  },
+  {
+    "id": "20559db4c71072fe",
+    "leader_name": "visit",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-25",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "On 26 November 2026, as part of his working visit to Trabzon Province, Ruslan Kazakbaev, Ambassador of the Kyrgyz Republic to the Republic of Türkiye, met with Erkut Çelebi, President of the Trabzon Chamber of Commerce and Industry, and members of th EGOV.KG",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84U0NtRXFiLWlxSERXRGJCQmt1SkJLaDR4VWxkdTNYSUtqcGJuQjRsWEItbV9qdWJYQ2w5aFRMS3lwS2VhcnVCbmlrUndyYlprS2dXWG5TNG9yVmY4bWlmTTM4UWN3LTAz?oc=5",
+    "published_at": "2026-12-25T01:38:13Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
+  },
+  {
     "id": "911b57aaa5c7056e",
     "leader_name": "AKD",
     "leader_title": "President",
@@ -16,7 +168,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "3d3e117543c9deb3",
@@ -27,7 +179,7 @@
     "origin_inferred": false,
     "visit_date": "2026-12-25",
     "event_type": "official_visit",
-    "destination": "",
+    "destination": "Japan",
     "summary": "BTA :: Bulgarian Prime Minister Begins Official Visit to Saudi Arabia БТА",
     "source_name": "Google News - Global Leader Visits",
     "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfLVBwV0gxTkhEWjQtVzlkcUI3S1BleS1kRlo1QzVoeUtjYWxTeE5IeVFIYjhsNDhvd3RvMU44S0Y0UV83bDlyTWdBMlFWdzNuSDlxZ1k3d1puWDJVbnlYTA?oc=5",
@@ -35,7 +187,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:47Z"
+  },
+  {
+    "id": "d4b9819095041805",
+    "leader_name": "Visit",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-24",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Ambassador of Kazakhstan Pays a Working Visit to Borjomi GOV.KZ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByZWlPZVZDMWhSekM5aGRhQXNhS3RmWFBCVkxqSHdmTjdtek15ZU55Z2NObTlXYTVJQ0V1UHN6XzR6eEJtY1d3ckNReGUzMHVGVWM2a0lRSjN4b2hGcU5Tb2NsR1ZRRl9nOHNfc1Z0N3ZMaFZMY1V5bA?oc=5",
+    "published_at": "2026-12-24T23:51:16Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-26T04:21:46Z",
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "3e690ad444cce775",
@@ -54,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "698146b1fe1dc837",
@@ -73,7 +244,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "23f8b6d2ab83639a",
@@ -92,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "8101a06b340d26fc",
@@ -111,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "e4a30cf0608a3ce6",
@@ -149,7 +320,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-24T04:41:29Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:47Z"
   },
   {
     "id": "90f33a45414565bd",
@@ -6058,7 +6229,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-11-26T06:34:52Z",
-    "updated_at": "2026-12-13T11:24:36Z"
+    "updated_at": "2026-12-26T04:21:47Z"
   },
   {
     "id": "8592e3592ebf31b8",
@@ -28478,7 +28649,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-26T04:21:46Z"
   },
   {
     "id": "98851e22d48696b0",
