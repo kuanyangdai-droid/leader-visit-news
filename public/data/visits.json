@@ -1,5 +1,119 @@
 [
   {
+    "id": "f226ec1be7ba01d0",
+    "leader_name": "",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-27",
+    "event_type": "other",
+    "destination": "",
+    "summary": "越南政府总理黎明兴：发挥元首外交的战略引领作用 Thông tấn xã Việt Nam (TTXVN)",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOUllrUVZObl9GN2ZYTkJpMERTRWJKOGJBQ1NDUm1pbDhiUlNOdHA4Zkxkc1ZzTkZDTDlua3ppR2xHamFQUDNxalo2S0hicTliZi1CQ3k0ODdpemh0MnB5by0zQkdIcWlEWV9KWTE0V25PODN5LU1jSnVRWnpRcFVpYjJYX1JBUXh3T1pNdnA4aWRjR203SmRrNlo0TUZLdEpVX1JLZHdTUUtyalQxQ1c1aWVaWklHVzNvZHlOQ1dlQ19SVkJ1dU9IemNfZVo0X2MyMWhDT2RybGE5UkJZRXpnNG5BUjRTWjV6aDZOTnBvZnZRUTZoTkhuVWpWOG00S0YzQm9TcWFsUmszWE9vM1FKemVnN1ZFajZHaWwyNWFua2NOVS1TdHFVREFRb1ZOb2E3QTNoMC02akMwS1E4RzF0LWdaRzFHcjkwVk03RWZJMnVpVXJsaW4zLUR4ZlVpRXBFYjVXUDdFSjhNbC1qbkw5c0V6SE81c29G?oc=5",
+    "published_at": "2026-12-27T02:54:05Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:56Z"
+  },
+  {
+    "id": "932ccb0ccef83233",
+    "leader_name": "Visit",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Ambassador of Kazakhstan Pays a Working Visit to Batumi GOV.KZ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmM3J3YmZKdFRBaUJWamJlYWVfNEx0UkJDYWxpZWx4a0ZTc0tWRzRDNzc3ZjhTNk1hTTlHc0d3bUdxRGhVUWtYOGVkOEdaME56ZXFjWlpxRU5IVHd1WFkyaGZtRWlNbVJ6ODU1bnI1WnY0S21sRDl4eg?oc=5",
+    "published_at": "2026-12-26T15:33:35Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
+    "id": "46f5ab99cd5208fd",
+    "leader_name": "of Ukraine. All galleries",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "other",
+    "destination": "",
+    "summary": "All galleries — Official web site of the President of Ukraine Офіційне інтернет-представництво Президента України",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNjRjdGlVM2QwZUQ5S0h0NVlnaHFXeVBNZ2RLX1pBcU5Iejd5eGNfYlVFNE40SDQtWlNUTTZzcDYtNDVhdlRaUHUwaWR5eFVNWFZzcV9LTzNzQ1U5eGdpdktnclRfMF9Sbzl1b2ZFQTV3VjFBaFhldk9PbkR2U3ZBVndQRFhISXZBWWN0Yy1wbFI5SHNw?oc=5",
+    "published_at": "2026-12-26T14:42:55Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
+    "id": "d3bd217d2790f8b7",
+    "leader_name": "Le Minh Hung",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Prime Minister Le Minh Hung’s first working visit to China: Significant visit at pivotal moment Nhan Dan Online",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQWNjdTR5Z1hoT1VrQnBFdnQ3LTZnVW5jQUZDQ1pPaDNvWFFIMHpUemU4VEJLcmUxTUFiWDJ4QnZKUnA5dDBkbGRyTjhOTE0taTNGQmhiLWYyVDczaHFhOHhrc1BUT2UzaEkzREhIT3RLQ2k3ZFUwSnowVVZMQkdnd0VNZmhUcmljbmdMTTVzQVk1NEJQcVVyd3hhRGRvVEJGb3h3bXpGeW15M2hEUjB6NGZOZkNvVVE5TnpqX3N3SnlObFc4R1VwY0V3Yw?oc=5",
+    "published_at": "2026-12-26T14:17:29Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
+    "id": "940638e1f412f8c3",
+    "leader_name": "Le Minh Hung's first",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Prime Minister Le Minh Hung's first official trip to China: A special and significant moment. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOTdKYUFBMDhPVTNqWXU5bmc0ZWVDWEdjdnUwUk1tb1hnSktPeF9pWE9WaHhLSV8tYWRUdmNYZGNkc2dTTm8zNktSRFk1ZkxYSTVOM083VndaQWJFY1M2TV9MMjJ5cS1CRGhqTmFUaVFtTnprOGdUUWxSeW5OVmJjdksyYjVEYlQ3TU45Ym1OWkd0MXI5R2dFUTNFS2hYWWRBQlpPVDBsU2RmYzljRWVmM2EzSWlEMlZhaDNYYURZM3FTQzA3QnQtaC0yNmhhR3lwS0NhTEgtcw?oc=5",
+    "published_at": "2026-12-26T07:03:40Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
+    "id": "50bdbf5678e4b76b",
+    "leader_name": "Charles",
+    "leader_title": "King",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "King Charles arrives in US for state visit amid differences over Iran war DD News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkdPb2RZamxQQ1lSRFhVU2xuUGJKY0tOcm9nTzdLZEk2MFVPSjJFM2FZOGNGMHN4WmhvdS0zMDVnRjNrMlFjU2FuT3J2cXJ0cTRjdWNJWGNudzA2VUwwdUphRi12bWxHaDhtWkQzeGVWOUNZdlRDeUFmdzU1QS1qd2Nhb3o5bVNyMFJKZ0hxbTliU24xWmpzZFh0MUlFbjlS?oc=5",
+    "published_at": "2026-12-26T04:04:12Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
     "id": "f2f53a79a492c7d8",
     "leader_name": "Min Aung Hlaing",
     "leader_title": "President",
@@ -16,7 +130,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-26T04:21:47Z"
+    "updated_at": "2026-12-27T03:59:56Z"
   },
   {
     "id": "cdd439245bd51293",
@@ -35,26 +149,45 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:47Z",
-    "updated_at": "2026-12-26T04:21:47Z"
+    "updated_at": "2026-12-27T03:59:56Z"
   },
   {
     "id": "60a336901e812692",
     "leader_name": "",
-    "leader_title": "",
-    "country": "",
-    "origin": "",
-    "origin_inferred": false,
+    "leader_title": "总统",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
     "visit_date": "2026-12-26",
-    "event_type": "other",
-    "destination": "",
-    "summary": "State Visits 2026 The Royal Watcher",
+    "event_type": "conference_attendance",
+    "destination": "China",
+    "summary": "Myanmar leader to visit China ahead of peace conference Bangkok Post",
     "source_name": "Google News - Global Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TSXR6UDRlOHExNER5RXBHZDJDR0ZZbko0ZExMdzhNMlRjUjE0N1ZKcVUyTUgtTXdMZ3E2VjVJSy0xRENEdzlGQWJpcGVERVZvaUZXZktZbHFZUEo0czJZWEhYdGJUVkFwMmc?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX0d2bVFjdmtLRTk4bDNLVmhtMTdvSm5UclZVdjR0aDZyeUJXWmk5TWpWdTA4aFdhQjNlcDFodWdYZ3dvaml2Q2Q3Mi1SQk85SzJfakZNYm9xNmd1cGM2QnJVN0paWjBIcC1Eb0FIeDQxWl8wejZ6ZU1YdndOelNseGJCZVlHSUdXRmFGMEluQTJ4UzQ1a0tENnR2dVlQZw?oc=5",
     "published_at": "2026-12-26T00:02:41Z",
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-26T04:21:46Z"
+    "updated_at": "2026-12-27T03:59:56Z"
+  },
+  {
+    "id": "696c8159f67b12bb",
+    "leader_name": "Xi Jinping",
+    "leader_title": "King",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-12-25",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Saudi Defence Minister delivers King Salmans message to Xi Jinping during Beijing visit Daily Excelsior",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0R5VmtGVFNkOU4zcWdfN1lrc0xSaDFnRjU4WlZrSE03dnVWVlYtZnctN0xqdVdHUDFIeFc1c2NFQms2VTQ5dDFodUgzT0lFS0dQdGNJRE0tMGtCa2lPdk9sOGZPOC16X3JaMzkyRmdoS3lZN1NoSlJaclhmVVN0d00wTWxLVDhPZTRRWkJRMk9SSWJiNEhXaHViY0ZOUzh4NXZaUTNjVlRVc0FyOGE2LWNIU1Z1V2NCMlpn0gG_AUFVX3lxTE4tbVhIcm8xS1E2dXcwc2lscmtJU3JfbU14R2gxMlA3akItcVY0Z0dReFA1R2FFNFczWDJ4d0VQaWRuS3dybHg4Y1g2Q0lielpWNU80NEdlMUtQWVA1YWs0QUhmVll1OGM2UE5wMkxLZ3BGN2ZQaW1KN3k4eGdUOXJGNnh2TFpZNFZXcEZlcUJEYndGOUxWbFJ3NWVkUDl0OUtOcHRhNFEwTFYtSV9yZWwzSjVVM3FXR1c5bDlldE9n?oc=5",
+    "published_at": "2026-12-25T22:54:18Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "a667135d5b66f66d",
@@ -73,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-26T04:21:46Z"
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "358871e0c5cf423f",
@@ -92,7 +225,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-26T04:21:46Z"
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
+    "id": "cb8619b84f41a4ca",
+    "leader_name": "of Armenia",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-25",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Prime Minister of Armenia and State Minister for Foreign Affairs of Japan discussed issues related to development of bilateral relations 1Lurer",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VSXpYUVJMNFg1UHVNVTFJbmtDNk5hQ19WaG04bG9UTnNSVnU1RXF5VGtEaVNEemtUcTdVLUJGY3hNR2pfOUxLSA?oc=5",
+    "published_at": "2026-12-25T11:25:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "b44a4094579a495d",
@@ -111,7 +263,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-26T04:21:46Z"
+    "updated_at": "2026-12-27T03:59:54Z"
+  },
+  {
+    "id": "e5f655858757af5a",
+    "leader_name": "receives Japan",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-25",
+    "event_type": "other",
+    "destination": "",
+    "summary": "The Prime Minister receives Japan’s State Minister for Foreign Affairs Վարչապետ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUs5emRRZnNraFAxaVBzUHhJNzVxMGpxWVR3WG4ybG16ZE1pcGFzMlhNWnlzcE0ySDAydENpSG1nQndmVXMtZGNvTWZRdFl1Wkk2STYyaFV5S1JYRE1JaE9IamZnb0RZMkVkamlEMUNxTWFVLWhRUzkxb3hYaGZPczdiV01CSDNiYmtkVUhnMA?oc=5",
+    "published_at": "2026-12-25T08:00:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-27T03:59:54Z",
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "5e8b0e721ebbb4f1",
@@ -130,7 +301,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-26T04:21:46Z"
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "20559db4c71072fe",
@@ -187,7 +358,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-25T04:23:55Z",
-    "updated_at": "2026-12-26T04:21:47Z"
+    "updated_at": "2026-12-27T03:59:56Z"
   },
   {
     "id": "d4b9819095041805",
@@ -14380,7 +14551,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-25T04:23:56Z"
+    "updated_at": "2026-12-27T03:59:56Z"
   },
   {
     "id": "6525dd8a718bb919",
@@ -23044,7 +23215,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-09-01T03:16:09Z",
-    "updated_at": "2026-12-25T04:23:55Z"
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "2008e4cb7aca8c0c",
@@ -26939,7 +27110,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-11T01:18:35Z",
-    "updated_at": "2026-08-30T03:17:00Z"
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "33918af1349aa252",
@@ -28649,7 +28820,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-12-26T04:21:46Z"
+    "updated_at": "2026-12-27T03:59:54Z"
   },
   {
     "id": "98851e22d48696b0",
