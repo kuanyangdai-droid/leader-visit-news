@@ -1,22 +1,174 @@
 [
   {
-    "id": "f226ec1be7ba01d0",
+    "id": "0e2d3299a0bafd6e",
+    "leader_name": "Tokayev traveled",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-28",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Davos to Miami: Where President Tokayev traveled in 2026 Qazinform",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb2NlamsybFdydFBzSnRsX01NamlFWVE1cnhFc3VsQThrWEtTNUxtblB4UnpTVElCVXhENlhXMHBQNzk0ZVdlMktjLTZ5dDQwamJvNDU4UjFVM0ZnMHRuTkhidTVtcDJKckY5OTA4RWVhRGJxZlhNbkZHckFMS2JaaWNHTVY1amxlXzRKS01EdXFfQnfSAZMBQVVfeXFMTUVBc2hEUEh5aGJIWDdUdVNDSUN5eDJDMy1WTmhmTUFpbkpOck8tclZrcF9fY0YxVWNtOTN6VlQzRDZwWDhtUlo3UWxRVGZDZ1U5TEZTZGJZTDVTb2pBamFDNkEwdnQ5MTNNWkxsRGxxWkhPQ1FMcUtUaXBUM0RfWUthS0g0SVlBSzlRalFUM3VjNGRV?oc=5",
+    "published_at": "2026-12-28T03:04:12Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:38Z"
+  },
+  {
+    "id": "f567973e93e7f921",
     "leader_name": "",
+    "leader_title": "President",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-28",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "Myanmar President meets Thai Prime Minister in China The Star",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3hBUVpXTkp3Ry1sRFpmekh3d3J2MHVjd3h4Um9WTnZmT0J0QXZBU003TmdBU3JnTmVYMUxMWVhIa1otVDlxZl9jQlRlb0psbUp1aXB4b092b09oLU43MHc0WlhHZWVfZndkLWFFVXkzd1h6VXo1SzVyVjZ2VzFFaWV4TFJDZFB0Qmp5X3k4ZGVOUzhBeU4zZ2ZYcnU0S0EyeVp1STdEOTM2VU91NmFMT3RScF9lZw?oc=5",
+    "published_at": "2026-12-28T02:54:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:39Z"
+  },
+  {
+    "id": "fc9179cc03286c8c",
+    "leader_name": "visit. PM",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-27",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "PM arrives in Bahrain for official working visit Egypt Independent",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWFQSmZWSnN1eFF4N3Y2UHJqODJ0elg2eHEwV1RuVHNfT1dSaWdNWkNzUkMzNmlPN2FPRmgtdHVEbGQyYVZLQktBSXdLR1lxamhBZFpxdmw4UHhWMFFoRFpnVUc1OXdKMHFCaGk5Y0ozSEZlTHpjU1RiUzNXVTZac0VPdW94RUVRMkE?oc=5",
+    "published_at": "2026-12-27T11:36:06Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:38Z"
+  },
+  {
+    "id": "eceb1654fed020c2",
+    "leader_name": "黎明兴",
     "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-27",
+    "event_type": "conference_attendance",
+    "destination": "China",
+    "summary": "黎明兴总理抵达中国，开始出席澜沧江-湄公河合作第五次领导人会议之行 cn.baochinhphu.vn",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQSUp2Sk5tOTZWRElNZnRTNkc4Z1Z0bXJwOEZDWV9aUU1Nemx2czduc2dMcVdubWVCV3lmODVhQUZBZGFMaHZ1bndhYUFiU1p5TFRvLWVDc2JrS210elJHenU5MmIzYTZEX0Z0WmNJc0dFS1A0ekRTQjc5MDF3ZU56cXJlZmN6RzRPRVFJNDJ0a1N0RXNqcmNOd3VzbFRiUzFkOC1laDBDTEFjU2EtQ3QyMHlUNHFDV2dieFhOeWtyN2EwN3NzOXl3dk14cng1V014aWc1eGdMd2dEeVJReFdtVmh5clNwSjlIeHZCMUVzdGtKNlZCaFdDc2pBd0Fyd2s2SVl1WEJuQWJjc0lEOV92YkotREtlblpGdm5pZy1mUVpOT1VkRk1BSVVSd3dHX21fenk0SEtsRUg3VXBFcjFtUzI2SjFpTEdJOFlFZXlzLVl4ZzIxU2d2THhQd08yb0xmdE1iNVV4d0NybWNMNXliQm5RcEpmcU41aVM1OTBCUkpPZlZKNVN6ZmZRX2IwcGRqZnp3VXl0VW1oV0IxcHgyc2puWUMyVTN5UllHaTNKa0lBdzRJQll6S2VIaGNlWkFSVTBDdmZsSzVCZTU4YUNwNU1Gbw?oc=5",
+    "published_at": "2026-12-27T07:30:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:39Z",
+    "updated_at": "2026-12-28T04:29:39Z"
+  },
+  {
+    "id": "9bee868992d8ae61",
+    "leader_name": "Le Minh Hung",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-27",
+    "event_type": "conference_attendance",
+    "destination": "China",
+    "summary": "Prime Minister Le Minh Hung arrives in China to attend the Mekong-Lancang Cooperation Summit. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ3kySXRUWkRWeXRxc2VNclo2U2tNWWdMN29DMm9uaTlMdFNsck5aVE5IZFMwck1sYkpUampHcHpYbjBPSVJHaURxNi0xeWFzQV9laEh6Rm92QS1YTWhvLVU3NGVZRWcwVDNOSUNwUHlFWVhpblU1Q2xBbVJjNC1xMThRSHhDY2xpbDJzNHIydTNCQzNQdkhjbG12bDVlSGw4SF83VTl4dWlTYy1PSGc?oc=5",
+    "published_at": "2026-12-27T06:42:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:38Z"
+  },
+  {
+    "id": "d5b8d5cec6285ab8",
+    "leader_name": "Min Aung Hlaing",
+    "leader_title": "President",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-27",
+    "event_type": "working_visit",
+    "destination": "China",
+    "summary": "President U Min Aung Hlaing departs for China on working visit to attend 5th Mekong-Lancang Cooperation Leaders’ Meeting Eleven Media Group Co., Ltd",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcko3V0pjX3JDZVNaTS12TDlOSGhxZl9lYmlZalB1Mnc2Q2I3MXZUY2NWM19XYXNWSXR1V0FhdTVTcm9fazJRVGhraGpvZzJ2Qko4clBHcnBNSEtNcURodHIxU2R5NDBNb05BS3VMTzBYWjRDX1c5eFJHdHczU3M5WFYwWi1BTGk1OFg4Y3AzMkxuUGxRUmNVZllmV2Q4cURjQkZnbUlCM0h2YUU4RUotWi1rOGwyZDV5RE1VN00wMA?oc=5",
+    "published_at": "2026-12-27T06:40:26Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:39Z"
+  },
+  {
+    "id": "2b37baba8f57df87",
+    "leader_name": "Vows",
+    "leader_title": "President",
     "country": "",
     "origin": "",
     "origin_inferred": false,
     "visit_date": "2026-12-27",
     "event_type": "other",
     "destination": "",
-    "summary": "越南政府总理黎明兴：发挥元首外交的战略引领作用 Thông tấn xã Việt Nam (TTXVN)",
-    "source_name": "Google News - Chinese Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOUllrUVZObl9GN2ZYTkJpMERTRWJKOGJBQ1NDUm1pbDhiUlNOdHA4Zkxkc1ZzTkZDTDlua3ppR2xHamFQUDNxalo2S0hicTliZi1CQ3k0ODdpemh0MnB5by0zQkdIcWlEWV9KWTE0V25PODN5LU1jSnVRWnpRcFVpYjJYX1JBUXh3T1pNdnA4aWRjR203SmRrNlo0TUZLdEpVX1JLZHdTUUtyalQxQ1c1aWVaWklHVzNvZHlOQ1dlQ19SVkJ1dU9IemNfZVo0X2MyMWhDT2RybGE5UkJZRXpnNG5BUjRTWjV6aDZOTnBvZnZRUTZoTkhuVWpWOG00S0YzQm9TcWFsUmszWE9vM1FKemVnN1ZFajZHaWwyNWFua2NOVS1TdHFVREFRb1ZOb2E3QTNoMC02akMwS1E4RzF0LWdaRzFHcjkwVk03RWZJMnVpVXJsaW4zLUR4ZlVpRXBFYjVXUDdFSjhNbC1qbkw5c0V6SE81c29G?oc=5",
+    "summary": "Cuba's President Vows 'No Surrender' as US Tensions Rise Tempo.co English",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFlYYTVCcVJoNzlZdmZqWkd6T2RuOFVnc0JQVnBoaGNVdFZ1WG5zNFFPczJsVXJBeVJJNlVTVkhtU3lhaENBUUVWWE8zS29nbzVibTN2V1E2VkRuMXFSMmFhUXFEUXNteU5WX2xEMDNMTzVOdV9qVXB1QW9NdTlydEdHTHJ3NEJ4OFZoMTM1RQ?oc=5",
+    "published_at": "2026-12-27T06:02:25Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:38Z"
+  },
+  {
+    "id": "811c49b11624306f",
+    "leader_name": "Le Minh Hung's working",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-27",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "During Prime Minister Le Minh Hung's working visit: Let's open up a \"Vision 2.0\" for Mekong-Lancang cooperation. Vietnam.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObmtNS2YxTHduX1VSXzZsZEpHS0FYbWVhTS03VnlaYlIzQXVOdjNYLWNLVGhjTU01Vk1EZjBPTk1COGVueGFMd2pqZWkzSDNnY2dYMWFfay01dFVFRHU4ZGRFRURwZi1qNXdKbm5kWm5OSEdUOVQ2OW1KNWxtaEFyVHVPaTN6T0F0VElvYmZQRVdCRzA4ZWthN3lVMzhFZ19UYlRwbnRpQXphekpyT1RvSU1NeThQWEltd0szSU9uamE?oc=5",
+    "published_at": "2026-12-27T05:57:17Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:38Z"
+  },
+  {
+    "id": "f226ec1be7ba01d0",
+    "leader_name": "",
+    "leader_title": "总理",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-27",
+    "event_type": "meeting",
+    "destination": "",
+    "summary": "Myanmar President Meets Thai Prime Minister in China Eleven Media Group Co., Ltd",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNk1mWEdPaklNV0E0V2Jyd2ZBbW52M2VEandHM2N5QzEyZF9XaWgxOXYyaWFkSVhMT2h5aFhELU1lZVRCLVdLMjA3QXdCT1ZsZ0ZrSGVpd1k1WS0zVmwwZDhIY0JoR1FYSEtMYVh3VE51d05NakFYNGxPT1p1Y1kzWDlyV0VrSWtqRHZJ?oc=5",
     "published_at": "2026-12-27T02:54:05Z",
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-27T03:59:54Z",
-    "updated_at": "2026-12-27T03:59:56Z"
+    "updated_at": "2026-12-28T04:29:39Z"
   },
   {
     "id": "932ccb0ccef83233",
@@ -35,7 +187,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-27T03:59:54Z",
-    "updated_at": "2026-12-27T03:59:54Z"
+    "updated_at": "2026-12-28T04:29:38Z"
   },
   {
     "id": "46f5ab99cd5208fd",
@@ -54,7 +206,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-27T03:59:54Z",
-    "updated_at": "2026-12-27T03:59:54Z"
+    "updated_at": "2026-12-28T04:29:38Z"
   },
   {
     "id": "d3bd217d2790f8b7",
@@ -73,7 +225,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-27T03:59:54Z",
-    "updated_at": "2026-12-27T03:59:54Z"
+    "updated_at": "2026-12-28T04:29:38Z"
+  },
+  {
+    "id": "2e64aabf51ca4d68",
+    "leader_name": "of Singapore His Excellency",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-26",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Joint Press Statement on State Visit of Prime Minister of Singapore His Excellency Mr. Goh Chok Tong (8-11 July, 2004) Ministry of External Affairs",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPVVhmMjJ4THRpcWg0VTZScUFUczE2aW5nWlFzdU5HVkZrTXF3dS00cmZHRTR4UnM2bkhCVUgtOGVmOVliZklZTkVSQUc1TXBJMTR0REl0RU1pUWktbWVGb25vbWxYV2lENHlCVERpN1FKUThYaEw4dG5UTi1rN2Nlei1RZlB3MFZrWmVXd0xuQmdEOXIxQTQ4TDlKczAybG5pWS1xalgyMDNxZUR3R0ZEQXl0aTlyeW9leGRJbzBxQUdkVEt2MXRMLXB0STl3dmI5Z2NadTZWSlVLNG9KTjJ6dk5UTE01aWxtLXFNN0FRYlBjVGFBdjJ1czUwNXpYUQ?oc=5",
+    "published_at": "2026-12-26T14:07:29Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-28T04:29:38Z",
+    "updated_at": "2026-12-28T04:29:38Z"
   },
   {
     "id": "940638e1f412f8c3",
@@ -92,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-27T03:59:54Z",
-    "updated_at": "2026-12-27T03:59:54Z"
+    "updated_at": "2026-12-28T04:29:38Z"
   },
   {
     "id": "50bdbf5678e4b76b",
@@ -130,7 +301,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-27T03:59:56Z"
+    "updated_at": "2026-12-28T04:29:39Z"
   },
   {
     "id": "cdd439245bd51293",
@@ -168,7 +339,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-27T03:59:56Z"
+    "updated_at": "2026-12-28T04:29:39Z"
   },
   {
     "id": "696c8159f67b12bb",
@@ -263,7 +434,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-27T03:59:54Z"
+    "updated_at": "2026-12-28T04:29:38Z"
   },
   {
     "id": "e5f655858757af5a",
@@ -14551,7 +14722,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-27T03:59:56Z"
+    "updated_at": "2026-12-28T04:29:39Z"
   },
   {
     "id": "6525dd8a718bb919",
@@ -28820,7 +28991,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-12-27T03:59:54Z"
+    "updated_at": "2026-12-28T04:29:38Z"
   },
   {
     "id": "98851e22d48696b0",
