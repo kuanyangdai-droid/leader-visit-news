@@ -1,5 +1,119 @@
 [
   {
+    "id": "e26e5fd58f220b82",
+    "leader_name": "古巴",
+    "leader_title": "外长",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-29",
+    "event_type": "other",
+    "destination": "",
+    "summary": "古巴外长：所有领导人都将战斗在最前线，必要时战死在这里 观察者网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6WDVmU3VKRHZpSmhpajRQbnVYWnI5VEhiOTBiODE3RWdqSGp5RVdKOUU5Y2FNMUZGRXBEa3E4U0diSkVhZ01RcF9hUTluVm5ENi1ieHdYNU4xbm5Wcm5xZXl3c1MyNGp4cVBTZ2RCb19SREU?oc=5",
+    "published_at": "2026-12-29T03:44:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:44Z",
+    "updated_at": "2026-12-29T05:43:44Z"
+  },
+  {
+    "id": "bcb7bd47689c09fd",
+    "leader_name": "Pays Courtesy Calls",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-29",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Lao National Assembly President Pays Courtesy Calls on Senior Cambodian Leaders ຂ່າວສານປະເທດລາວ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81Z2N2ay0zWmFZYzZDbGw0Wk5ycjh2eVY4RWsyekl5Vmw2T0ItX19MQ2JMUEhLVVJKVnpyUWY2NjctWTl6WG9mVTdnYXZzdzltbFAxaU5n?oc=5",
+    "published_at": "2026-12-29T02:05:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:43Z",
+    "updated_at": "2026-12-29T05:43:43Z"
+  },
+  {
+    "id": "5e2cfd6c505fb53e",
+    "leader_name": "",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-29",
+    "event_type": "other",
+    "destination": "",
+    "summary": "越南政府总理黎明兴与中国国务院总理李强举行会谈 Thông tấn xã Việt Nam (TTXVN)",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQMEpLVzBpMGVxUzRaNkdyNG5fRUEtNFZLeTVTcW9vXzhxTzJYdm5STWlwbWtGSFBueGpneF8wUDFPVUxndGlGbE1HQVE2WXZEbmsyblFrYnlNUXBWdkdDbHdYQWdOWmI0U1ZoNGtqT1lRMkM5aFpBZktYSGpvUTFRLXVtZktycEtxY3ZMN1VNU2g5Wk55QlBIckswLWhGcm1CY3FDVzBvT3lqRGVXcGl1dDJPUk1GN3REeTVwNXFXNUt4cEVSdEdzZGV2YU1WY21WNkhVZ1o1b2NnSmVrVVBxRUh1Yl92RWFqNHFsRUl4Y3M2djliTnBfS01tQ213R3N3ZjBtU1ExZUVIalhkX3lMUWhlRzNjNUg5UFNIbDVPMm5iUFFLUUhhOWxscFAtRlBrdjN2MWdSTjA0Unl6SC1GeFBvNUcwZGtPM1FjUWRpVFNCeE9mTjR2eFNqVjJ3TkhaR2FHZlRXVWFRZElfWnRuV2pCT1U5dkpu?oc=5",
+    "published_at": "2026-12-29T00:50:27Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:44Z",
+    "updated_at": "2026-12-29T05:43:44Z"
+  },
+  {
+    "id": "288f9b855f3fc487",
+    "leader_name": "Visit",
+    "leader_title": "king",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-28",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Ambassador of Kazakhstan Pays a Working Visit to Mongolia’s Selenge Province GOV.KZ",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xeHpOeXJEeTJXeEZaWENvSnAyRTNiTllxcWhMRnY0YXJhSThnWWcwN3JFbG03M0RqYTFTNEhZUDM5cTdiZkhLdlZSZjhRcEhLSTVqVjE2WU4taDJQNm0zZjBMNF9OYV9ZWUFocUY1bFk0MXhpZlk2N2todnBNQQ?oc=5",
+    "published_at": "2026-12-28T12:53:05Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:43Z",
+    "updated_at": "2026-12-29T05:43:43Z"
+  },
+  {
+    "id": "7a5aff1f3838be01",
+    "leader_name": "authorized representatives of two",
+    "leader_title": "president",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-28",
+    "event_type": "other",
+    "destination": "",
+    "summary": "The Central Election Commission registered the authorized representatives of two presidential candidates. open.kg",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZkptaGNiVmJUWVQ4RWhVT1g1UEd4aDJiWkhIRnkwRjVIN19aYnJJS2xCY1NGN0hBbHM3OXhhc3RwQ0hyUVVxYTJPZ1A5bS03N3dkVnNObmN4RzAzWl9ZMlVSTWJLT0daYjBXdExzTGpIQmtBN0FndzVDdjV6ZDRoemhhNEt6Z0NKNHZSTm9leDN5bm9HV2VOdGJMbFFCZVkxemxtdm1pbW1yVEVodFdN?oc=5",
+    "published_at": "2026-12-28T07:01:44Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:43Z",
+    "updated_at": "2026-12-29T05:43:43Z"
+  },
+  {
+    "id": "31d7a3af21240491",
+    "leader_name": "Min Aung Hlaing",
+    "leader_title": "President",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-28",
+    "event_type": "official_visit",
+    "destination": "",
+    "summary": "Myanmar President Min Aung Hlaing to arrive in Hong Kong for two-day official visit The Standard (HK)",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDI2NWlVS0VYWUFzcU1haXcwMlZzTVpwejdlMFpnTUIya0NCSDloNHVPZ3VOSEs2dlAzZEVORHZZaktQWDRtNkxMaGZBV3E2ZFVtUGhJYTRqM0d4S0JXMWZ4RktKeHZVMXRTZWdOYkF3YzVrcERCQUlBczlsWkc2WE85Y0VUUU81c1N6SnV3ekw3SGFTVUxXeUdTcmQ4WHpjemVrMFBLS2wxNDNQd3F6RWppYjNpTjB6Q29WOWpIOHpXdE5SQmxrd0ZRSDlWLWM?oc=5",
+    "published_at": "2026-12-28T06:23:57Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:43Z",
+    "updated_at": "2026-12-29T05:43:44Z"
+  },
+  {
     "id": "0e2d3299a0bafd6e",
     "leader_name": "Tokayev traveled",
     "leader_title": "President",
@@ -16,7 +130,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "f567973e93e7f921",
@@ -27,7 +141,7 @@
     "origin_inferred": true,
     "visit_date": "2026-12-28",
     "event_type": "meeting",
-    "destination": "",
+    "destination": "China",
     "summary": "Myanmar President meets Thai Prime Minister in China The Star",
     "source_name": "Google News - Global Leader Visits",
     "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY3hBUVpXTkp3Ry1sRFpmekh3d3J2MHVjd3h4Um9WTnZmT0J0QXZBU003TmdBU3JnTmVYMUxMWVhIa1otVDlxZl9jQlRlb0psbUp1aXB4b092b09oLU43MHc0WlhHZWVfZndkLWFFVXkzd1h6VXo1SzVyVjZ2VzFFaWV4TFJDZFB0Qmp5X3k4ZGVOUzhBeU4zZ2ZYcnU0S0EyeVp1STdEOTM2VU91NmFMT3RScF9lZw?oc=5",
@@ -35,7 +149,26 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:39Z"
+    "updated_at": "2026-12-29T05:43:44Z"
+  },
+  {
+    "id": "573fe19d77be6e5e",
+    "leader_name": "gives Trump royal welcome",
+    "leader_title": "King",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-27",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "King gives Trump royal welcome on UK state visit New Age BD",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2NJdmRhNmV0Zl9iQ3JETm9pQlBweE4wVVRZbG5WMG9EMXhJQ01sdjVBRDY5R0tueEh6WmdMQkptWFQ1WC1WZGxUa3l4QWZUMHpIeEVDR3NwT3pYblYwQVlvVE5YVWtuQ2owR3dCUDZKUm84V2doeGxZNHctWnBIYWcwMmVaa0trZk81RQ?oc=5",
+    "published_at": "2026-12-27T23:54:46Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-29T05:43:43Z",
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "fc9179cc03286c8c",
@@ -54,7 +187,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "eceb1654fed020c2",
@@ -73,7 +206,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:39Z",
-    "updated_at": "2026-12-28T04:29:39Z"
+    "updated_at": "2026-12-29T05:43:44Z"
   },
   {
     "id": "9bee868992d8ae61",
@@ -92,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "d5b8d5cec6285ab8",
@@ -111,7 +244,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:39Z"
+    "updated_at": "2026-12-29T05:43:44Z"
   },
   {
     "id": "2b37baba8f57df87",
@@ -130,7 +263,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "811c49b11624306f",
@@ -149,7 +282,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "f226ec1be7ba01d0",
@@ -168,7 +301,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-27T03:59:54Z",
-    "updated_at": "2026-12-28T04:29:39Z"
+    "updated_at": "2026-12-29T05:43:44Z"
   },
   {
     "id": "932ccb0ccef83233",
@@ -434,7 +567,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-26T04:21:46Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-29T05:43:43Z"
   },
   {
     "id": "e5f655858757af5a",
