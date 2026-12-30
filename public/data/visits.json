@@ -1,5 +1,62 @@
 [
   {
+    "id": "f4e8349660955d31",
+    "leader_name": "Narendra Modi",
+    "leader_title": "",
+    "country": "India",
+    "origin": "New Delhi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-29",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Luxembourg’s Grand Ducal couple to make first state visit to India; PM Modi talks to focus on trade, investment, technology The Tribune",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOOUREN3ZLbXo0ZVdpTEJQN055Y1lZTzRERVB3YnFDTC1hRzZnd2FQVUhLa1hsUmtjUWlwXzdXeVd4a0FzQVpZNjhBX1NUQUZQODZEWThsM1RFaXRBZEhveExKNEp1dGFZMFJBcU5zM3R3bnVuWDFyUXk5bVhSZkdwbWlHc2d6T25TVVoza0hwYUFvMGRPUWhGSndrNFYtSURaZm9MbWZOQUJsX1ZtUjdiOTZNWXcxWWtxN1h3U05qNFRPZzUwWmZicy1oN1Q3b1NNUXp0OTltWjdaTktGaHVFVDV6R2UwRDVNYnJLZVAxUXhKNTBEYjZkQ1hoMW5HREhTUUlmSkdxcWduWk1iYzF1RWJn0gGSAkFVX3lxTE45REQ3dkttejRlV2lMQlA3TnljWVlPNERFUHdicUNMLWFHNmd3YVBVSEtrWGxSa2NRaXBfN1d5V3hrQXNBWlk2OEFfU1RBRlA4NkRZOGwzVEVpdEFkSG94TEo0SnV0YVkwUkFxTnMzdHdudW5YMXJReTltWFJmR3BtaUdzZ3pPblNVWjNrSHBhQW8wZE9RaEZKd2s0Vi1JRFpmb0xtZk5BQmxfVm1SN2I5Nk1ZdzFZa3E3WHdTTmo0VE9nNTBaZmJzLWg3VDdvU01RenQ5OW1aN1pOS0ZodUVUNXpHZTBENU1icktlUDFReEo1MERiNmRDWGgxbkdESFNRSWZKR3FxZ25aTWJjMXVFYmc?oc=5",
+    "published_at": "2026-12-29T21:12:48Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-30T04:44:10Z",
+    "updated_at": "2026-12-30T04:44:10Z"
+  },
+  {
+    "id": "529fd4573c949ed8",
+    "leader_name": "Min Aung Hlaing",
+    "leader_title": "总统",
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
+    "visit_date": "2026-12-29",
+    "event_type": "other",
+    "destination": "China",
+    "summary": "缅甸总统敏昂莱将访问中国香港 缅华网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzclB1RGNXTTZHVEh0bTZFYzdFMTh4VC1MYy13dS1TamZCbC1CQjdua1FrZ2Z1czNWbFJVX1BPTDFManpsRkNiNWFTWHg1SGpGVGFwTlF4OA?oc=5",
+    "published_at": "2026-12-29T17:35:32Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-30T04:44:11Z",
+    "updated_at": "2026-12-30T04:44:11Z"
+  },
+  {
+    "id": "1ecbe9da048e203f",
+    "leader_name": "托卡耶夫",
+    "leader_title": "总统",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-29",
+    "event_type": "departure",
+    "destination": "",
+    "summary": "125项法律、27次出访、183场会晤：托卡耶夫总统2026年履职回顾 哈通社",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDaU96SWpaTEUtWHJsQjRXSmp4YmRPSkhqQ0Fid29kUHJKNWMzYUZLcFZvYTdpTld6MEhRSzhIMVZiYW9RZ2F2SkJpeGxaRElhYXRmcl82dlpTVHEzQWfSAVxBVV95cUxNLXl1RlpROTZUNlp2OTY3YklYc1dRVFhCMjFpWU9FbFhVNnRkVlpNRFdjc01xVVdNeFdqbHZDQk45aUlOUnd1TThmU1N5NlRhMFlCai1kWE9mYWhzLQ?oc=5",
+    "published_at": "2026-12-29T11:07:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-30T04:44:11Z",
+    "updated_at": "2026-12-30T04:44:11Z"
+  },
+  {
     "id": "e26e5fd58f220b82",
     "leader_name": "古巴",
     "leader_title": "外长",
@@ -16,7 +73,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-29T05:43:44Z",
-    "updated_at": "2026-12-29T05:43:44Z"
+    "updated_at": "2026-12-30T04:44:11Z"
   },
   {
     "id": "bcb7bd47689c09fd",
@@ -35,26 +92,45 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-29T05:43:43Z",
-    "updated_at": "2026-12-29T05:43:43Z"
+    "updated_at": "2026-12-30T04:44:10Z"
   },
   {
     "id": "5e2cfd6c505fb53e",
     "leader_name": "",
     "leader_title": "总理",
-    "country": "",
-    "origin": "",
-    "origin_inferred": false,
+    "country": "Myanmar",
+    "origin": "Naypyidaw",
+    "origin_inferred": true,
     "visit_date": "2026-12-29",
     "event_type": "other",
     "destination": "",
-    "summary": "越南政府总理黎明兴与中国国务院总理李强举行会谈 Thông tấn xã Việt Nam (TTXVN)",
+    "summary": "缅甸总统访问武汉大学，与李德仁院士互赠礼物- 湖北日报新闻客户端 湖北日报传媒集团",
     "source_name": "Google News - Chinese Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQMEpLVzBpMGVxUzRaNkdyNG5fRUEtNFZLeTVTcW9vXzhxTzJYdm5STWlwbWtGSFBueGpneF8wUDFPVUxndGlGbE1HQVE2WXZEbmsyblFrYnlNUXBWdkdDbHdYQWdOWmI0U1ZoNGtqT1lRMkM5aFpBZktYSGpvUTFRLXVtZktycEtxY3ZMN1VNU2g5Wk55QlBIckswLWhGcm1CY3FDVzBvT3lqRGVXcGl1dDJPUk1GN3REeTVwNXFXNUt4cEVSdEdzZGV2YU1WY21WNkhVZ1o1b2NnSmVrVVBxRUh1Yl92RWFqNHFsRUl4Y3M2djliTnBfS01tQ213R3N3ZjBtU1ExZUVIalhkX3lMUWhlRzNjNUg5UFNIbDVPMm5iUFFLUUhhOWxscFAtRlBrdjN2MWdSTjA0Unl6SC1GeFBvNUcwZGtPM1FjUWRpVFNCeE9mTjR2eFNqVjJ3TkhaR2FHZlRXVWFRZElfWnRuV2pCT1U5dkpu?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE03N1YzMW5hOVNKUW1XWTgzRE5fZkxTVWJvdHo3aC0zaUFrcXhQSFhKWnk5OFFpSzdmLVpoTmtaX1ZYSWthdVZwRktlYXVlM3F4clBtbG96dUc?oc=5",
     "published_at": "2026-12-29T00:50:27Z",
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-29T05:43:44Z",
-    "updated_at": "2026-12-29T05:43:44Z"
+    "updated_at": "2026-12-30T04:44:11Z"
+  },
+  {
+    "id": "43ee4de6ee8f234a",
+    "leader_name": "Le Minh Hung",
+    "leader_title": "Prime Minister",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-28",
+    "event_type": "working_visit",
+    "destination": "",
+    "summary": "Overview of Prime Minister Le Minh Hung’s working visit to China english.vov.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbXZsTTgtblBKNE81TERleDBvQ3VvaF8tNDF6b18wcTFvVlZtc1F0akhWY05qeEE4QnhVSFVZTnpyRURFemJJLUN5OE9hc09obFdIbDE0VU5RQ012cU1pbk0xUDZGNmtUWlZ3UVM3b2tBMFpNb2g2am9qbWstMFNKN2VxUmZMRDVNV3J3U1hpUHBsZTNQZGlJWjh1R1pCWkJkVm1VZzZmMA?oc=5",
+    "published_at": "2026-12-28T16:36:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-30T04:44:10Z",
+    "updated_at": "2026-12-30T04:44:10Z"
   },
   {
     "id": "288f9b855f3fc487",
@@ -92,7 +168,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-29T05:43:43Z",
-    "updated_at": "2026-12-29T05:43:43Z"
+    "updated_at": "2026-12-30T04:44:10Z"
   },
   {
     "id": "31d7a3af21240491",
@@ -103,15 +179,15 @@
     "origin_inferred": true,
     "visit_date": "2026-12-28",
     "event_type": "official_visit",
-    "destination": "",
-    "summary": "Myanmar President Min Aung Hlaing to arrive in Hong Kong for two-day official visit The Standard (HK)",
-    "source_name": "Google News - Global Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDI2NWlVS0VYWUFzcU1haXcwMlZzTVpwejdlMFpnTUIya0NCSDloNHVPZ3VOSEs2dlAzZEVORHZZaktQWDRtNkxMaGZBV3E2ZFVtUGhJYTRqM0d4S0JXMWZ4RktKeHZVMXRTZWdOYkF3YzVrcERCQUlBczlsWkc2WE85Y0VUUU81c1N6SnV3ekw3SGFTVUxXeUdTcmQ4WHpjemVrMFBLS2wxNDNQd3F6RWppYjNpTjB6Q29WOWpIOHpXdE5SQmxrd0ZRSDlWLWM?oc=5",
+    "destination": "Myanmar",
+    "summary": "缅甸总统敏昂莱将正式访问香港 东盟头条",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rWG5Yd1pxVGQ5WGpVNGpSTlpjS1lVcGctVkFXN1RRNXA5Rno5S2Flemx3R1Y2RW5OdGF0b2ZxWTY3ZlNVN01oOGE3RQ?oc=5",
     "published_at": "2026-12-28T06:23:57Z",
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-29T05:43:43Z",
-    "updated_at": "2026-12-29T05:43:44Z"
+    "updated_at": "2026-12-30T04:44:11Z"
   },
   {
     "id": "0e2d3299a0bafd6e",
@@ -149,7 +225,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-28T04:29:38Z",
-    "updated_at": "2026-12-29T05:43:44Z"
+    "updated_at": "2026-12-30T04:44:11Z"
   },
   {
     "id": "573fe19d77be6e5e",
@@ -29124,7 +29200,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-12-28T04:29:38Z"
+    "updated_at": "2026-12-30T04:44:10Z"
   },
   {
     "id": "98851e22d48696b0",
