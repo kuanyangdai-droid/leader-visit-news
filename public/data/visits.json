@@ -1,5 +1,119 @@
 [
   {
+    "id": "68f211727a142b28",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-31",
+    "event_type": "other",
+    "destination": "",
+    "summary": "World leaders’ visits leave their mark on Vietnam’s diplomacy in 2026 english.vov.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXpOazNfazVlXzBfS0tCTnk1dXl1Q2VabjVJUEo1M3RzT1d4cG5hSU1iZkxsN2RCWFFmNENDZDRqLTRQTjRMYXBqSFBvblo4Ukg1dDFwZU9URFFQaWN3T0I4cElVWXZ3RTl2WGhaaUUzZF9xTzBuQkItLW5Oa2tubFRHVWpUcjliUHVZbkxJb28zdi1OLTF4U0ZiLS1EVWNidFdHVFg3QVI4bUxfMDJnZFRQRzZBUUE?oc=5",
+    "published_at": "2026-12-31T03:40:21Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:51Z",
+    "updated_at": "2026-12-31T04:49:51Z"
+  },
+  {
+    "id": "a7efb2fa89fd13ed",
+    "leader_name": "冰岛",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-30",
+    "event_type": "other",
+    "destination": "",
+    "summary": "2027年首位访华的欧洲领导人来了！冰岛总理1月5日抵华，近一周行程释放什么信号？ News.QQ.com",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzMGVJbEtiaXE0WFYtbmMtUG1vbjZ4Q2tPcldIUERIVUd2MDVGeXFVSkhlbzQtUmYxMC1ISUhGeEx1TVQwSXFMdWtRYl84ZjlSMlJmWnpB?oc=5",
+    "published_at": "2026-12-30T15:15:20Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:53Z",
+    "updated_at": "2026-12-31T04:49:53Z"
+  },
+  {
+    "id": "e025de68ca2db6e1",
+    "leader_name": "习近平",
+    "leader_title": "总理",
+    "country": "China",
+    "origin": "Beijing",
+    "origin_inferred": true,
+    "visit_date": "2026-12-30",
+    "event_type": "other",
+    "destination": "",
+    "summary": "冰岛总理时隔近14年再访华 将与习近平会面 联合早报",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GZThhS0Z5LVgzUElWSVlDaHY4WEpvMDlwb2tEN3ZfUHJYZlZzV3Q5d2dSSno1b0UxdUJyQ1lZZGhfNlZsdFRfMmYybm82OENhOTB1R3ZRWUUyN2tEWlBqZU1zX1NQWUU3d0Rj?oc=5",
+    "published_at": "2026-12-30T14:52:05Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:53Z",
+    "updated_at": "2026-12-31T04:49:53Z"
+  },
+  {
+    "id": "557140bacbc9218c",
+    "leader_name": "writing letters",
+    "leader_title": "president",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-30",
+    "event_type": "other",
+    "destination": "",
+    "summary": "Sixteen children from Osh Region received New Year’s gifts after writing letters to the president. open.kg",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZFh0c0VHdGdiRE80RnRmWkJkYUl0RGNHRUtjN3RzTEYtNFpXa1I3QVJ6ekZ4OFJQeXJCVEd3c2NoX3RWRENrVDNCelFpcmJHQWdfUHdPU3AyUllUSV9WZWQxb19DRmRLYVprVEY3SHg1R1A0V1lSYW5aRndTMVdEcUVLSVhrTkFxbzgwNFh5aHZNNHk1TGE1Z0xXd0dyNFFUZktGNF9vSS05UVVhODRUVndEc1hYdlM1aWN6SUJQclN5eGJM?oc=5",
+    "published_at": "2026-12-30T10:08:02Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:51Z",
+    "updated_at": "2026-12-31T04:49:51Z"
+  },
+  {
+    "id": "69ad1484083b452c",
+    "leader_name": "Narendra Modi",
+    "leader_title": "",
+    "country": "India",
+    "origin": "New Delhi",
+    "origin_inferred": true,
+    "visit_date": "2026-12-30",
+    "event_type": "state_visit",
+    "destination": "",
+    "summary": "Luxembourg Grand Ducal couple to make first state visit to India; PM Modi to hold talks on trade, investment DD News",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUEV6RkdGVXVrdjAxSHdGTHFJbUFzVW8zVWRVUWd0NGR2Y1FRV3NaTHJ6T29pUnV2dlBTWnBoTDhBVHdCYjRxa2E3M01EdFRaZ1R6ZldjaXEzcDZfckdwVGFJeW01LTl1R1I4aTBXUmlYU3dJbkpROXVvRG9iYXZ3SEpua25aenQwWkZ6WWE2cXdLU2Y1V1phbWUwTlFhbXJnQWJjV3E5WE5xZ0I0ci1KVGZzWl80R3p0a1A0UGthdjlHb0IzT2U4YV9obHk?oc=5",
+    "published_at": "2026-12-30T09:54:01Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:51Z",
+    "updated_at": "2026-12-31T04:49:51Z"
+  },
+  {
+    "id": "dd1c9e657df6299a",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-30",
+    "event_type": "state_visit",
+    "destination": "India",
+    "summary": "Grand Duke And Duchess Of Luxembourg To Make Maiden State Visit To India From Jan 6-11 ETV Bharat",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdFpIQ05UT1NRYWtlbjN5d3BNTk5KWHJ3ai1DUmhmS1RGV0lPTGV4b1NNbFkwNnotby1zUWJIN2wzRVNvV09iTWI3RkNiaWZsbFhKNkdyajBBV29MWXlmRFlHeFpLNkRELWRQMElwZnZ2NDVoenBHX0NNUEpDelI1MGFaYkxVWXU1R3VZTUFLTXlOQVRhTkstQ0tmMExFMl9icVJsN0JyQnBDcDZkeGxOTmNzSjlraU5qa0lIOVRmcW1BdG5nWFlWX0dVbFVwR0YwV0J30gHYAUFVX3lxTE94cWU2Zzk4ZHg5Y3RxLUc4bnIwZVAydUJRQ3Jpb1NlVzNoV0szd3NYRm1iTk1DWkp3YndmdzhuRHJSclJISlAxY2dINGVnNDRiSHVkVlN6aXNVNm5MOVdEbC02eWZ1VWoxUXhNWWIxT2hDQ2Y2NWZMLUtlUW9oUmk4d2g1bnRSTUEydlZMOVpKZ29PMG5Fcml2VWhma1J6TlZWWlVVMTNEZ3hlUXdkZ21NeTNPTzJvSkJiOS1xSUtyMndSMVdQTnR0dFZhNl9RaFN0aTNUWk11YQ?oc=5",
+    "published_at": "2026-12-30T03:44:13Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:51Z",
+    "updated_at": "2026-12-31T04:49:53Z"
+  },
+  {
     "id": "f4e8349660955d31",
     "leader_name": "Narendra Modi",
     "leader_title": "",
@@ -16,7 +130,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-30T04:44:10Z",
-    "updated_at": "2026-12-30T04:44:10Z"
+    "updated_at": "2026-12-31T04:49:51Z"
   },
   {
     "id": "529fd4573c949ed8",
@@ -35,7 +149,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-30T04:44:11Z",
-    "updated_at": "2026-12-30T04:44:11Z"
+    "updated_at": "2026-12-31T04:49:53Z"
   },
   {
     "id": "1ecbe9da048e203f",
@@ -54,7 +168,26 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-30T04:44:11Z",
-    "updated_at": "2026-12-30T04:44:11Z"
+    "updated_at": "2026-12-31T04:49:53Z"
+  },
+  {
+    "id": "c60c30eab0abb244",
+    "leader_name": "斯洛伐克",
+    "leader_title": "总理",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2026-12-29",
+    "event_type": "other",
+    "destination": "",
+    "summary": "斯洛伐克总理再访俄晤普京 提倡停火换俘反对欧盟天然气禁令 香港01",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQRzdhZnRYUVpCbDVRQUhPSEkya2ZaQmZpRWF4WWVnRUN0S2JTVmhYaG90Nk4tSmNUUFJCVUFNYXdWVzlFb04zajZ6VmVSOTZfeWVFNDhfc0Y2cGZVY2Z2d3o2NFNfUVFjeUpoR2FrOFpIVkVTaUlKUnNjczN5Z21CS0tOWkFZM3NrOGc1WHltSms5LUlRLVNqaUdkbU93TWhKcnVYdktzLUlPd29YTFFwSERaNENLS0FhZ1ZhNVk2TWdqbGhaMzFMV0IyTmt1YVZXd2w5VHJJckkzeDN4Vl9vSTgxVTZ2c2p0akl2bGtRNWl3R1FmOVlzWFFFeEVRb2JITUlrYzVyWVRuYU9qejNOY1R1b2t0VkNtWk9TYUtMNWlWbUYzUlczNEgzTUtrYTV0R0VDVXM2aGJNM3J1Zkw1MnVrdU9SeW5teUVYbC1CRnRNU184OVNWTWtkYndsdFk0UXByRWNFbTJUaU44U3E3RFVxTkFqTnZoVHhZbjd4TW9ld0w2R2dnMF9XUlpBc3dqcTFBS0Vva2pXMlNZSGpscTRrVWQ1eE9VdENnT3pnTmNhQkxuVFA3WWEyV05qOFE?oc=5",
+    "published_at": "2026-12-29T07:21:00Z",
+    "language": "zh",
+    "possibly_special_aircraft": false,
+    "created_at": "2026-12-31T04:49:53Z",
+    "updated_at": "2026-12-31T04:49:53Z"
   },
   {
     "id": "e26e5fd58f220b82",
@@ -111,7 +244,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-12-29T05:43:44Z",
-    "updated_at": "2026-12-30T04:44:11Z"
+    "updated_at": "2026-12-31T04:49:53Z"
   },
   {
     "id": "43ee4de6ee8f234a",
@@ -14931,7 +15064,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2026-10-13T05:11:11Z",
-    "updated_at": "2026-12-28T04:29:39Z"
+    "updated_at": "2026-12-31T04:49:53Z"
   },
   {
     "id": "6525dd8a718bb919",
@@ -29200,7 +29333,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2026-08-04T02:04:21Z",
-    "updated_at": "2026-12-30T04:44:10Z"
+    "updated_at": "2026-12-31T04:49:51Z"
   },
   {
     "id": "98851e22d48696b0",
