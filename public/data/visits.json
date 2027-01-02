@@ -1,5 +1,62 @@
 [
   {
+    "id": "c5b31ef672a409b5",
+    "leader_name": "To Lam",
+    "leader_title": "President",
+    "country": "Vietnam",
+    "origin": "Hanoi",
+    "origin_inferred": true,
+    "visit_date": "2027-01-01",
+    "event_type": "other",
+    "destination": "",
+    "summary": "General Secretary, President To Lam’s foreign visits in 2026 en.baochinhphu.vn",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdk1aRzFFQmY2SmJZZUJfT09zMEtueV9YNk9QZFJaYXRvX2hVV1RZTktnQWFUaUxvOWNqcXdzazdvVGFYbnF2QUViQjBuQVM3RHhjcy1ERFJFSFJ0RS1naFhxU2EzeXltVDh1QUo0eUhoMWZjSGI3Y3BvSzMxMUF3MjV4ZEM3d0JrNEZhaV81Ulp2Yi16RmpSSEtBUkRvaURUaUphMURzY1hIdW8?oc=5",
+    "published_at": "2027-01-01T23:44:00Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2027-01-02T04:39:20Z",
+    "updated_at": "2027-01-02T04:39:20Z"
+  },
+  {
+    "id": "c99c39ffc750826f",
+    "leader_name": "of Ukraine. All galleries",
+    "leader_title": "President",
+    "country": "",
+    "origin": "",
+    "origin_inferred": false,
+    "visit_date": "2027-01-01",
+    "event_type": "other",
+    "destination": "",
+    "summary": "All galleries — Official web site of the President of Ukraine Офіційне інтернет-представництво Президента України",
+    "source_name": "Google News - Global Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPekRoNDd0OWVpY01ueXM4UG9aa29DaXlEa2lKSm82blZSUlVlVm9tQ0ozTEpmRThoaGdLb21SS2M3Ty1IXzVkVnBwSmNvT01PMjdRLVdaSFZCckgwaFdpa2liQlpaZDBnQVZvVGNLYlBWRkhTd0tGYm1iRHI3QTl3OHphU2FaenhXcUlPc3loWC0wLTg2?oc=5",
+    "published_at": "2027-01-01T20:54:47Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2027-01-02T04:39:20Z",
+    "updated_at": "2027-01-02T04:39:20Z"
+  },
+  {
+    "id": "f30d3305d6f028dc",
+    "leader_name": "",
+    "leader_title": "",
+    "country": "North Korea",
+    "origin": "Pyongyang",
+    "origin_inferred": true,
+    "visit_date": "2027-01-01",
+    "event_type": "other",
+    "destination": "Philippines",
+    "summary": "朝鲜领导人下达指示，要求在新的一年里，跟中国走得更近 搜狐网",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV0JzN2ZXLUdKWXpERmpWeU01ZTVpUTVWUk9KRVRnZnFubkFkVzFuRERNdXlkU01vckZtUVBBU0dCcjdRNWxWYmVFc2RoX3dHNXh3aUEwX0E3XzQxSnk1dll0QXRRRzRjNnJrZThob1NpNmpJVExyNnc1V3laNjlqcFNHN2ZlYVo3dHhUSg?oc=5",
+    "published_at": "2027-01-01T19:37:55Z",
+    "language": "en",
+    "possibly_special_aircraft": false,
+    "created_at": "2027-01-02T04:39:20Z",
+    "updated_at": "2027-01-02T04:39:22Z"
+  },
+  {
     "id": "b6e64f022de0ad0a",
     "leader_name": "埃尔多安",
     "leader_title": "总统",
@@ -16,7 +73,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2027-01-01T05:06:45Z",
-    "updated_at": "2027-01-01T05:06:45Z"
+    "updated_at": "2027-01-02T04:39:22Z"
   },
   {
     "id": "35c917455d512c46",
@@ -35,7 +92,7 @@
     "language": "en",
     "possibly_special_aircraft": false,
     "created_at": "2027-01-01T05:06:44Z",
-    "updated_at": "2027-01-01T05:06:44Z"
+    "updated_at": "2027-01-02T04:39:20Z"
   },
   {
     "id": "885a42caeea1b2d8",
@@ -54,7 +111,7 @@
     "language": "zh",
     "possibly_special_aircraft": false,
     "created_at": "2027-01-01T05:06:45Z",
-    "updated_at": "2027-01-01T05:06:45Z"
+    "updated_at": "2027-01-02T04:39:22Z"
   },
   {
     "id": "cad9767482111524",
@@ -98,20 +155,20 @@
     "id": "68f211727a142b28",
     "leader_name": "",
     "leader_title": "Prime Minister",
-    "country": "",
-    "origin": "",
-    "origin_inferred": false,
+    "country": "North Korea",
+    "origin": "Pyongyang",
+    "origin_inferred": true,
     "visit_date": "2026-12-31",
-    "event_type": "working_visit",
-    "destination": "",
-    "summary": "Prime Minister of the RA arrived in the Russian Federation on a two-day working visit ArmInfo",
-    "source_name": "Google News - Global Leader Visits",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiVGJ1bHFJWHczOHQ2R2FfNlNpOW1vNnJsUUdMMVNzR1FIZkFDWGxyU0czQnMwdHJMYkp5S2ZWd2Y5ZVIyRl9LcUFQdjBBZGMyOENKRGpJazRNMUxkZWgxSXBn?oc=5",
+    "event_type": "other",
+    "destination": "United States",
+    "summary": "朝鲜领导人金正恩称在导弹拦截领域取得突破——《韩国先驱报》 UA.NEWS",
+    "source_name": "Google News - Chinese Leader Visits",
+    "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY0xpY21NTmFjVC16cWdFb3pITlNhSnBGNWRUZGQwRGhCaU5DeEJNZ0tJM2d4YTJmVTB5MFk1U1k1MERmbUlLMkgxYkVwRXJfRWEzYWFlaUF5YWlZNm1Gb3k4Mi1RWnZSTWtxejIyTFBqTTdhc0dWOXdhN1hFQjFiTXZPRzlLY1hZUFAxSGhtdVJ4Wm1vQUpUZkNidFRnYzdCZWdnelQ0aU9VNDVLR2c?oc=5",
     "published_at": "2026-12-31T03:40:21Z",
     "language": "en",
     "possibly_special_aircraft": true,
     "created_at": "2026-12-31T04:49:51Z",
-    "updated_at": "2027-01-01T05:06:45Z"
+    "updated_at": "2027-01-02T04:39:22Z"
   },
   {
     "id": "a7efb2fa89fd13ed",
